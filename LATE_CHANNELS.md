@@ -73,3 +73,6 @@ The daily sync places each build when it first appears. When another channel shi
 | 34.20261129.103.1 | user-with-ota-canary-release-signed | v13486 | lines/late/34.20261129.103.1 |
 | 34.20261129.103.1 | user-with-ota-canary-signed | v13487 | lines/late/34.20261129.103.1 |
 | 34.20261129.103.1 | user-with-ota-canary-release-signed-netstack3 | v13488 | lines/late/34.20261129.103.1 |
+| 34.20261130.103.1 | user-with-ota-canary-release-signed | v13497 | lines/late/34.20261130.103.1 |
+| 34.20261130.103.1 | user-with-ota-canary-signed | v13498 | lines/late/34.20261130.103.1 |
+| 34.20261130.103.1 | user-with-ota-canary-release-signed-netstack3 | v13499 | lines/late/34.20261130.103.1 |
