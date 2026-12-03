@@ -137,12 +137,12 @@ fuchsia.bluetooth.Domain
 fuchsia.bluetooth.EnableAac
 fuchsia.bluetooth.EnableAvrcpTarget
 fuchsia.bluetooth.InitiatorDelay
-fuchsia.bluetooth.SourceFlushTimeout
 fuchsia.bluetooth.ControllerEncodingCvsd
 fuchsia.bluetooth.ControllerEncodingMsbc
 fuchsia.bluetooth.OffloadType
 fuchsia.bluetooth.WideBandSpeech
 fuchsia.bluetooth.EnableSink
+fuchsia.bluetooth.SourceFlushTimeout
 fuchsia.bluetooth.SourceType
 fuchsia.bluetooth.LegacyPairing
 fuchsia.power.SuspendEnabled
@@ -166,6 +166,8 @@ fuchsia.hwinfo.ProductManufacturer
 hwinfo
 fuchsia.hwinfo.ProductModel
 fuchsia.hwinfo.ProductName
+fuchsia.mediacodec.AllowedMagmaCodecUrls
+codec_factory
 fuchsia.memory.CaptureOnPressureChange
 memory_monitor
 fuchsia.memory.CapturePeriodically
@@ -314,7 +316,6 @@ forensics
 omaha-client-service-config-data
 omaha-client
 dev-class
-codec_factory
 dev-mediacodec
 media-codec
 dev-gpu
@@ -351,7 +352,6 @@ dev-bt-hci
 bt-hci
 dev-securemem
 securemem
-dev-tee
 dev-topological
 factory_reset
 factory
@@ -630,6 +630,7 @@ fuchsia.hardware.network.Service
 fuchsia.hardware.ram.metrics.Service
 fuchsia.hardware.securemem.Service
 fuchsia.hardware.skipblock.Service
+fuchsia.hardware.tee.Service
 fuchsia.hardware.thermal.Service
 fuchsia.hardware.ufs.Service
 fuchsia.storage.partitions.PartitionService
