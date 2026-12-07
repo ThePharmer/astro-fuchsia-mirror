@@ -95,3 +95,13 @@ The daily sync places each build when it first appears. When another channel shi
 | 34.20261203.103.1 | user-with-ota-canary-signed | v13538 | lines/late/34.20261203.103.1 |
 | 34.20261203.103.1 | user-with-ota-canary-release-signed-netstack3 | v13539 | lines/late/34.20261203.103.1 |
 | 33.20261022.103.4400 | user-with-ota-teamfood-test-signed | v13548 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-dogfood-release-signed | v13555 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-dogfood-release-signed-gia | v13556 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-dogfood-release-signed-i18n | v13557 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-dogfood-release-signed-i18n-gia | v13558 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-partner-dogfood-release-signed | v13559 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-partner-prodfood-release | v13560 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-prodfood-release-gia | v13561 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-prodfood-release-signed-gia | v13562 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4400 | user-with-ota-prodfood-release | v13563 | lines/releases/33.20261022.103 |
+| 34.20261203.103.1 | user-with-ota-prodfood-test | v13551 | lines/late/34.20261203.103.1 |
