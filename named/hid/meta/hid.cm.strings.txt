@@ -6,7 +6,8 @@ meta/bind/hid.bindbc
 colocate
 true
 default_dispatcher_opts
-allow_sync_calls
+allow_sync_callsdevfs_class_names
+input
 fuchsia.inspect.InspectSink
 /svc/fuchsia.inspect.InspectSink
 diagnostics
@@ -18,7 +19,7 @@ fuchsia.hardware.hidbus.Service
 /svc/fuchsia.hardware.hidbus.Service
 fuchsia.hardware.input.Service
 /svc/fuchsia.hardware.input.Service
-gen/src/ui/input/drivers/hid/hid.cml
+bazel-out/fuchsia_platform_arm64-opt/bin/src/ui/input/drivers/hid/hid.cml
 sdk/lib/driver_component/driver.shard.cml
 sdk/lib/inspect/client.shard.cmlsdk/lib/inspect/offer.shard.cml
 sdk/lib/inspect/use.shard.cml
