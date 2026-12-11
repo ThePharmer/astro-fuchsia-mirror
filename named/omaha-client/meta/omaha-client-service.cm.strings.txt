@@ -2,12 +2,6 @@ binary
 bin/omaha_client_service
 fuchsia.omaha.AllowRebootWhenIdle
 allow_reboot_when_idle
-fuchsia.omaha.AllowVbmetaCupPublicKeyOverride
-allow_vbmeta_cup_public_key_override
-fuchsia.omaha.CupPublicKey
-cup_public_key
-fuchsia.omaha.CupPublicKeyId
-cup_public_key_id
 fuchsia.omaha.FuzzPercentageRange
 fuzz_percentage_range
 fuchsia.omaha.PeriodicIntervalMinutes
@@ -18,10 +12,6 @@ fuchsia.omaha.StartupDelaySeconds
 startup_delay_seconds
 fuchsia.omaha_app_id
 app_id
-fuchsia.omaha_cup_public_key
-vbmeta_cup_public_key
-fuchsia.omaha_cup_public_key_id
-vbmeta_cup_public_key_id
 fuchsia.omaha_url
 omaha_url
 fuchsia.ota_channel
@@ -34,6 +24,8 @@ build-info
 /config/build-info
 config-data
 /config/data
+fuchsia.cobalt.SystemDataUpdater%
+/svc/fuchsia.cobalt.SystemDataUpdater
 fuchsia.feedback.ComponentDataRegister
 /svc/fuchsia.feedback.ComponentDataRegister
 fuchsia.feedback.CrashReporter
@@ -48,6 +40,8 @@ fuchsia.power.CollaborativeRebootInitiator
 /svc/fuchsia.power.CollaborativeRebootInitiator
 fuchsia.power.internal.CollaborativeRebootScheduler
 /svc/fuchsia.power.internal.CollaborativeRebootScheduler
+fuchsia.stash.Store2
+/svc/fuchsia.stash.Store2
 fuchsia.update.CommitStatusProvider
 /svc/fuchsia.update.CommitStatusProvider
 fuchsia.update.installer.Installer
@@ -59,8 +53,6 @@ fuchsia.logger.LogSink
 /svc/fuchsia.logger.LogSink
 fuchsia.update.config.OptOut
 /svc/fuchsia.update.config.OptOut
-data
-/data
 fuchsia.update.Listener
 fuchsia.update.Manager
 fuchsia.update.channel.Provider
@@ -71,6 +63,7 @@ fuchsia.update.verify.ComponentOtaHealthCheck
 /svc/fuchsia.update.channel.Provider
 /svc/fuchsia.update.channelcontrol.ChannelControl
 /svc/fuchsia.update.verify.ComponentOtaHealthCheck
+t%S_
 src/sys/pkg/bin/omaha-client/meta/omaha-client-service.cml
 sdk/lib/inspect/client.shard.cmlsdk/lib/inspect/offer.shard.cml
 sdk/lib/inspect/use.shard.cml
