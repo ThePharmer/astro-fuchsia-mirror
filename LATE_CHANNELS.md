@@ -134,3 +134,11 @@ The daily sync places each build when it first appears. When another channel shi
 | 34.20261214.103.1 | user-with-ota-canary-release-signed | v13637 | lines/late/34.20261214.103.1 |
 | 34.20261214.103.1 | user-with-ota-canary-signed | v13638 | lines/late/34.20261214.103.1 |
 | 34.20261214.103.1 | user-with-ota-canary-release-signed-netstack3 | v13639 | lines/late/34.20261214.103.1 |
+| 33.20261022.103.4601800 | user-with-ota-dogfood-minor-release-signed | v13654 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4601800 | user-with-ota-dogfood-minor-release-signed-gia | v13655 | lines/releases/33.20261022.103 |
+| 33.20261022.103.4601800 | user-with-ota-partner-dogfood-minor-release-signed | v13660 | lines/releases/33.20261022.103 |
+| 34.20261214.103.1 | user-with-ota-teamfood-release-signed | v13653 | lines/late/34.20261214.103.1 |
+| 34.20261214.103.1 | user-with-ota-teamfood-release-signed-gia | v13656 | lines/late/34.20261214.103.1 |
+| 34.20261216.103.1 | user-with-ota-canary-release-signed | v13657 | lines/late/34.20261216.103.1 |
+| 34.20261216.103.1 | user-with-ota-canary-signed | v13658 | lines/late/34.20261216.103.1 |
+| 34.20261216.103.1 | user-with-ota-canary-release-signed-netstack3 | v13659 | lines/late/34.20261216.103.1 |
