@@ -101,8 +101,6 @@ fuchsia.ui.input3.KeyEventInjector
 fuchsia.ui.views.ViewRefInstalled
 fuchsia.wlan.product.deprecatedclient.DeprecatedClient
 fuchsia.accessibility.semantics.SemanticsManager
-fuchsia.ui.composition.Allocator
-fuchsia.ui.composition.Flatland
 fuchsia.ui.input3.Keyboard
 fuchsia.accessibility.tts.EngineRegistry
 fuchsia.auth.oldtokens.CredentialsProducer
@@ -141,7 +139,9 @@ fuchsia.camera3.DeviceWatcher
 elements"
 fuchsia.media.Audio
 fuchsia.sysmem.Allocator
+fuchsia.ui.composition.Allocator
 elements 
+fuchsia.ui.composition.Flatland
 fuchsia.castsetup.ApiRegistry
 fuchsia.castsetup.StateWatcher
 fuchsia.castsysteminfo.Provider
@@ -242,12 +242,11 @@ fuchsia.settings.Audio
 fuchsia.settings.Display
 fuchsia.settings.Input
 fuchsia.settings.Light
-fuchsia.settings.LightWatcher
+fuchsia.settings.Privacy
+fuchsia.sysmem2.Allocator
 fuchsia.ui.brightness.ColorAdjustment
 fuchsia.ui.brightness.ColorAdjustmentHandler
 fuchsia.ui.policy.DisplayBacklight
-fuchsia.settings.Privacy
-fuchsia.sysmem2.Allocator
 fuchsia.ui.brightness.Control
 fuchsia.ui.input.ImeService
 fuchsia.ui.pointerinjector.Registry
