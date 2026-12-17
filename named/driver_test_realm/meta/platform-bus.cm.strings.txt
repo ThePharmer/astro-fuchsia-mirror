@@ -5,6 +5,8 @@ bind
 meta/bind/platform-bus.bindbc
 default_dispatcher_opts
 allow_sync_calls
+fuchsia.platform.bus.SoftwareDeviceIds
+software_device_ids
 fuchsia.platform.bus.SoftwareDeviceNames
 software_device_names
 fuchsia.power.SuspendEnabled
@@ -50,9 +52,9 @@ fuchsia.boot.metadata.MacAddressMetadata-
 /svc/fuchsia.hardware.platform.bus.ObservabilityService
 /svc/fuchsia.hardware.platform.bus.Service
 /svc/fuchsia.sysinfo.Service
-qaW_
-gen/src/devices/bus/drivers/platform/platform-bus.cml
-sdk/lib/driver_component/driver.shard.cml
+KuBb
+src/devices/bus/drivers/platform/meta/platform-bus.cml
+sdk/lib/driver/platform-device.shard.cmlsdk/lib/driver_component/driver.shard.cml
 sdk/lib/inspect/client.shard.cmlsdk/lib/inspect/offer.shard.cml
 sdk/lib/inspect/use.shard.cml
 sdk/lib/syslog/client.shard.cml
