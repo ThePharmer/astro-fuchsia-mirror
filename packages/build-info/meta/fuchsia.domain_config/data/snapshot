@@ -1,8 +1,8 @@
 <manifest version="1.1" attributes="debug-symbols-arm64">
   <projects>
-    <project name="fuchsia" path="." remote="https://fuchsia.googlesource.com/fuchsia" revision="a4808f35f66046bcff25e06f78d19a75cbe28aaa" gerrithost="https://fuchsia-review.googlesource.com" githooks="integration/git-hooks"/>
+    <project name="fuchsia" path="." remote="https://fuchsia.googlesource.com/fuchsia" revision="3260611254c283329f5ed1071226032fb5713811" gerrithost="https://fuchsia-review.googlesource.com" githooks="integration/git-hooks"/>
     <project name="protobuf-gn" path="build/secondary/third_party/protobuf" remote="https://fuchsia.googlesource.com/protobuf-gn" revision="6b035a310dfe295086762f024a6af5f7a67d874e" gerrithost="https://fuchsia-review.googlesource.com"/>
-    <project name="smart-integration" path="integration" remote="sso://turquoise-internal/smart-integration" revision="aba893738cef34916869085ec34df588468c4fd2" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
+    <project name="smart-integration" path="integration" remote="sso://turquoise-internal/smart-integration" revision="0e1ff55994c5c31c622cc22c82c1725076191469" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
     <project name="third_party/OpenCL-Headers" path="third_party/OpenCL-Headers" remote="https://fuchsia.googlesource.com/third_party/github.com/KhronosGroup/OpenCL-Headers" revision="755ae0abe204b1821117e61645c5a3579a4a0dcd" gerrithost="https://fuchsia-review.googlesource.com"/>
     <project name="third_party/OpenCL-ICD-Loader" path="third_party/OpenCL-ICD-Loader" remote="https://fuchsia.googlesource.com/third_party/github.com/KhronosGroup/OpenCL-ICD-Loader" revision="9ef8b1f3d66a491335863f490c07d0f8d9d1ac9b" gerrithost="https://fuchsia-review.googlesource.com"/>
     <project name="third_party/Vulkan-Headers" path="third_party/Vulkan-Headers/src" remote="https://fuchsia.googlesource.com/third_party/Vulkan-Headers" revision="5dd484dc0db8e5719d81bc8afb13d378ea1d96e8" gerrithost="https://fuchsia-review.googlesource.com"/>
@@ -157,7 +157,7 @@
     <project name="vendor/amlogic" path="vendor/amlogic" remote="sso://turquoise-internal/vendor/amlogic" revision="cdab2787d0da38b182ce3594c2b2e25c12334a02" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
     <project name="vendor/arm/camera" path="vendor/arm/camera" remote="sso://turquoise-internal/vendor/arm/camera" revision="a15ed3db760284e56b281485e9065cb1cde10855" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
     <project name="smart" path="vendor/google-smart" remote="sso://turquoise-internal/smart" revision="8903a24e3c61d1402b7113df0c92544a8064bd3b" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
-    <project name="vendor/google" path="vendor/google" remote="sso://turquoise-internal/vendor/google" revision="1f45c9f19fb3a05b540c128bc90688a1737e3eb2" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
+    <project name="vendor/google" path="vendor/google" remote="sso://turquoise-internal/vendor/google" revision="551824761fba1d1327bbf1a866938b15fa2ad5f9" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
     <project name="vendor/google/eval" path="vendor/google/eval" remote="sso://turquoise-internal/fx-eval" revision="a489eef6d6276da37870c644cac05fbdf29911c8" gerrithost="https://turquoise-internal-review.googlesource.com" githooks="integration/git-hooks"/>
     <project name="third_party/github.com/axboe/liburing" path="vendor/google/starnix/third_party/github.com/axboe/liburing/src" remote="sso://turquoise-internal/third_party/github.com/axboe/liburing" revision="9d707e2b7f1f56158921ec7d45fcecbf5eb6222f" gerrithost="https://turquoise-internal-review.googlesource.com"/>
     <project name="third_party/android/platform/hardware/interfaces" path="vendor/google/third_party/android/platform/hardware/interfaces/src" remote="https://fuchsia.googlesource.com/third_party/android/platform/hardware/interfaces" revision="ad6c3f901a7d9bcd7129c59c6b2bd59348c8e356"/>
@@ -176,29 +176,29 @@
     <hook name="install-environment" action="scripts/devshell/lib/add_symlink_to_bin.sh" project="fuchsia"/>
   </hooks>
   <packages>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/debug-symbols" version="version:162.0.8220.0" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromium">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/debug-symbols" id="NmWtUyeoPeQNAcRbcZN2DyG_pUqBr1ty4cSRP6tFkiUC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/debug-symbols" version="version:162.0.8222.0" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromium">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/debug-symbols" id="vRnW-45jrU3qIzNOZ1iZvWSZpcPnaXLutoSiaS0iD9QC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/debug-symbols" version="version:162.0.8220.0" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromium">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/debug-symbols" id="IdqYS6hZVWTedGDylEuEqs2gjCthsVV_WgOaOvYjadkC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/debug-symbols" version="version:162.0.8222.0" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromium">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/debug-symbols" id="3ibnveWxkAHJDWSi0jjnHy2aiVYakRfmWZ0D_lRk294C"></instance>
     </package>
-    <package name="chromecast/fuchsia/debug-symbols-arm64" version="version:568334" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromecast">
-      <instance name="chromecast/fuchsia/debug-symbols-arm64" id="NklsVdv7UrivkNRawicEolacspHFn7EdHbir3TeLVZEC"></instance>
+    <package name="chromecast/fuchsia/debug-symbols-arm64" version="version:568398" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromecast">
+      <instance name="chromecast/fuchsia/debug-symbols-arm64" id="sJnXnH3Cm_DRDAuDPy0Pd6gI8l4809EQL_kMhEmfI_MC"></instance>
     </package>
-    <package name="chromecast/fuchsia/debug-symbols-eng-arm64" version="version:568334" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromecast">
-      <instance name="chromecast/fuchsia/debug-symbols-eng-arm64" id="Fgd0n_Re7W2JbMGI9VTxQSETPyIN09wAl8gKEiI0Ef0C"></instance>
+    <package name="chromecast/fuchsia/debug-symbols-eng-arm64" version="version:568398" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromecast">
+      <instance name="chromecast/fuchsia/debug-symbols-eng-arm64" id="Cy2Bex6HIsatav4lbQz7imqA69wtDKshd6DXLjx0lzMC"></instance>
     </package>
-    <package name="chromecast/fuchsia/debug-symbols-userdebug-arm64" version="version:568334" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromecast">
-      <instance name="chromecast/fuchsia/debug-symbols-userdebug-arm64" id="Aqa2djG6kuP_gNt71CNortws3HubEpd8izssn3yiNBUC"></instance>
+    <package name="chromecast/fuchsia/debug-symbols-userdebug-arm64" version="version:568398" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromecast">
+      <instance name="chromecast/fuchsia/debug-symbols-userdebug-arm64" id="-0z3JFmoojrx2up0W0YH8ojSmnsTn8TohWCpVzladPAC"></instance>
     </package>
     <package name="chromium/fuchsia/web_engine/arm64/debug-symbols" version="version:162.0.8221.0" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-chromium">
       <instance name="chromium/fuchsia/web_engine/arm64/debug-symbols" id="vmeC7aiLj77mVeQoQtxRqBnv357p_IifFDuXYFtPcT0C"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-hci-virtual/debug-symbols-arm64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64">
-      <instance name="fuchsia/prebuilt/bt-hci-virtual/debug-symbols-arm64" id="DhJSvkOoqM6iw-1qmdyqozhbOkbquKB9v-jY3QQ-0AQC"></instance>
+    <package name="fuchsia/prebuilt/bt-hci-virtual/debug-symbols-arm64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64">
+      <instance name="fuchsia/prebuilt/bt-hci-virtual/debug-symbols-arm64" id="EjbPKLrlSmlGzFgLcqzW17yNnxRwqjGTpmH8FE3SrecC"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-host/debug-symbols-arm64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64">
-      <instance name="fuchsia/prebuilt/bt-host/debug-symbols-arm64" id="iH6vTis_imCqSdqfUBDYX_0BiD3e2Slf75a1vz3QptUC"></instance>
+    <package name="fuchsia/prebuilt/bt-host/debug-symbols-arm64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64">
+      <instance name="fuchsia/prebuilt/bt-host/debug-symbols-arm64" id="6LiWVaTAs-Ls8oRfaf3aOd2LdfV1uLoEltf5pby2In8C"></instance>
     </package>
     <package name="fuchsia/starnix/tests/syscalls/linux-debug-symbols-arm64" version="g3-revision:fuchsia_starnix_tests_20261216_02_RC00" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64">
       <instance name="fuchsia/starnix/tests/syscalls/linux-debug-symbols-arm64" id="thJL-4ftepzEM-uJ7QYcorcu2zYhVZ07QafraeXOLdsC"></instance>
@@ -212,14 +212,14 @@
     <package name="fuchsia_internal/lib/vulkan/libvulkan_freedreno-release-symbols" version="git_revision:3594ac59818f235606d571592d611bf4fdf7f6f6" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-vulkan-freedreno">
       <instance name="fuchsia_internal/lib/vulkan/libvulkan_freedreno-release-symbols" id="2PcWnwvaJZfw_bWzU9mvTL-50C5EoY-RNta6ovrDPSwC"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/bloom-symbols" version="bid:2@17247039" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
-      <instance name="fuchsia_internal/starnix/bloom-symbols" id="9gf0SCQ8zjimA8LsP7xBHPZJC_VZLA_jSTQy8PcGJvQC"></instance>
+    <package name="fuchsia_internal/starnix/bloom-symbols" version="bid:2@17261160" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
+      <instance name="fuchsia_internal/starnix/bloom-symbols" id="4GbKJbbAVz27CxpAZog8vUclgY6LSs2fyHonRrpqmHoC"></instance>
     </package>
     <package name="fuchsia_internal/starnix/cf-phone-arm64-symbols" version="bid:2@17247039" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
       <instance name="fuchsia_internal/starnix/cf-phone-arm64-symbols" id="sCCHemfD5RzDknSr5mskrWlh3xy0Wstj3f3T6l2jN0wC"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/gesha-symbols" version="bid:2@17247039" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
-      <instance name="fuchsia_internal/starnix/gesha-symbols" id="sb6bPwGQkskxbiI3ffFDeE6EAvH6ni2p0zIdA-rP-f4C"></instance>
+    <package name="fuchsia_internal/starnix/gesha-symbols" version="bid:2@17261160" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
+      <instance name="fuchsia_internal/starnix/gesha-symbols" id="4RB5lzUTasO5S3-CEYuJ-SHnUzTYq7GLCn56FdICSbMC"></instance>
     </package>
     <package name="fuchsia_internal/starnix/iris-dev-symbols" version="bid:2@17247039" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
       <instance name="fuchsia_internal/starnix/iris-dev-symbols" id="zO75LTWoRDQKaLJ4r_prI3s8QEeik70izptAX9SavCQC"></instance>
@@ -227,8 +227,8 @@
     <package name="fuchsia_internal/starnix/iris-symbols" version="bid:2@17247039" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64">
       <instance name="fuchsia_internal/starnix/iris-symbols" id="qv7wezldwTTODIlbXEGYbQxSGaGgGfvhXTW-HpkMw1YC"></instance>
     </package>
-    <package name="turquoise_internal/duocore/release/debug-symbols-arm64" version="g3-revision:libduocore_fuchsia_20261216_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-duocore">
-      <instance name="turquoise_internal/duocore/release/debug-symbols-arm64" id="U8qmn6BjYmQAZB2y_95i0naUsxAqkx8jnytqmSq6BZ0C"></instance>
+    <package name="turquoise_internal/duocore/release/debug-symbols-arm64" version="g3-revision:libduocore_fuchsia_20261217_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-duocore">
+      <instance name="turquoise_internal/duocore/release/debug-symbols-arm64" id="bpJ45Rvo9GM2Hh2katKJOEUXjyRyeMRGNiHqvFCC0GAC"></instance>
     </package>
     <package name="turquoise_internal/gallium/assistant-runner/debug-symbols-arm64" version="g3-revision:opal_20261216a_RC00" path="prebuilt/.build-id" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-flutter">
       <instance name="turquoise_internal/gallium/assistant-runner/debug-symbols-arm64" id="CVwT1MJsA8FT7u1_RcJzPPZJ9pYnVoIQOZo9IMn6RqYC"></instance>
@@ -257,41 +257,41 @@
     <package name="turquoise_internal/lib/libvulkan/libvulkan_powervr-symbols" version="git_revision:b4943abf7c39bc06d59225209c44d4653dba748a" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-powervr">
       <instance name="turquoise_internal/lib/libvulkan/libvulkan_powervr-symbols" id="OzqXJyq2x0uNx8ZdHTwrE-C_z1px8SgwzLOD8ctayWIC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/elaine/kronk/debug-symbols-arm64" id="Qgvj3j04X2ZQPKE9rGHmnFZ9FnT57cArccJMfr3Z214C"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/elaine/kronk/debug-symbols-arm64" id="zLbMcbxi0AnDC9QRPrRW2UmNIeWNgiMDdHeNc4n-dowC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk_eng/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/elaine/kronk_eng/debug-symbols-arm64" id="-Z42Y-xTuBCgN2Sa0fKF5dKDucejHfob6YE2hchs_xsC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk_eng/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/elaine/kronk_eng/debug-symbols-arm64" id="biN0uzwJwgRyPJVUcUYTxUZzrrUcxdZ2FWoWrdbOFsQC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk_userdebug/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/elaine/kronk_userdebug/debug-symbols-arm64" id="fZ7M-o-qB6XyuXh3bMzlSBXHD6NhJZRX-XjBl074VIMC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk_userdebug/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/elaine/kronk_userdebug/debug-symbols-arm64" id="Q94TIqyl9oB5bMLzRiwjsGE76rgxMmKMGmY_abJ2wxQC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/estelle/kronk/debug-symbols-arm64" id="HYw-QZn1i0B_9JxMzB6JuNcKQrQZq4YT4CYFmPj3qhcC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/estelle/kronk/debug-symbols-arm64" id="rowkzunWkbjNFJ7KamgI0Zx6eeV1Z9f9BiF9m35sBFAC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk_eng/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/estelle/kronk_eng/debug-symbols-arm64" id="p85wz6wTW8ptIW6PWVYIgfwO7UfZ4cdCWFm8SwXgzWEC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk_eng/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/estelle/kronk_eng/debug-symbols-arm64" id="RfXUUKUJvrU6F_DuqoD8KhVcQz3uzAVG2tVdFUbikw0C"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk_userdebug/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/estelle/kronk_userdebug/debug-symbols-arm64" id="SSyZI9K0jvOHbYL8LevBVm7GnPo3YaaHlVua9bvMZ1YC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk_userdebug/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/estelle/kronk_userdebug/debug-symbols-arm64" id="WhdQIvm6EXw_S0Em7HrkjJjZn1AjknvVDoTwIBpgKOUC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/newman/kronk/debug-symbols-arm64" id="_k6oFw0EeGbf7BUKq39dl9qbSI4lqdxce8Idalm_YEMC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/newman/kronk/debug-symbols-arm64" id="cvl1xZeqrciRDuSvjCW-HZq4c0iOrai-7BHrdhubfGcC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk_eng/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/newman/kronk_eng/debug-symbols-arm64" id="Lld9NR3i8OleTBd1PIE3pue1yhiVkQUliaNy9x_8zTQC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk_eng/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/newman/kronk_eng/debug-symbols-arm64" id="eB0sz8-5SjrB5wS4BR-hN4X-3ddo-os7nY_A-4hl350C"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk_userdebug/debug-symbols-arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
-      <instance name="turquoise_internal/libassistant/newman/kronk_userdebug/debug-symbols-arm64" id="Hx_Hm0GYDd3WVahJ-xhrzWtWngxnOhVyLRoU1kNecgIC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk_userdebug/debug-symbols-arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-kronk">
+      <instance name="turquoise_internal/libassistant/newman/kronk_userdebug/debug-symbols-arm64" id="6erXRsBrnfCE-t1BH_inEIjHhDONULHirql8wBHxxBkC"></instance>
     </package>
     <package name="turquoise_internal/libinteraction/perception/elaine/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20240719_RL1_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-perception-elaine">
       <instance name="turquoise_internal/libinteraction/perception/elaine/debug-symbols-arm64" id="8qpGTGveCJkBn-XyVoWI8-W0SwMQr5v-Hd8H5Rghlm4C"></instance>
     </package>
-    <package name="turquoise_internal/libinteraction/perception/estelle-ml-framework/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261216_RL7_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-perception-estelle-ml-framework">
-      <instance name="turquoise_internal/libinteraction/perception/estelle-ml-framework/debug-symbols-arm64" id="vcXayobhDWmBxdXvHzbS1puVqlOXPghQIy3CFvW_qssC"></instance>
+    <package name="turquoise_internal/libinteraction/perception/estelle-ml-framework/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-perception-estelle-ml-framework">
+      <instance name="turquoise_internal/libinteraction/perception/estelle-ml-framework/debug-symbols-arm64" id="isb5q91RcaSy0KRLoj-RsHLv6WCZKF0BvtdujaTcGUIC"></instance>
     </package>
-    <package name="turquoise_internal/libinteraction/perception/estelle/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261216_RL7_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-perception-estelle">
-      <instance name="turquoise_internal/libinteraction/perception/estelle/debug-symbols-arm64" id="QAwreSBQ0v8bnzuOKzHCGFnAI4KseDTk3bgaySW21PcC"></instance>
+    <package name="turquoise_internal/libinteraction/perception/estelle/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-perception-estelle">
+      <instance name="turquoise_internal/libinteraction/perception/estelle/debug-symbols-arm64" id="N18ojTWGTx3Gq_J2w1dbve0hGt2ZI9kkTq1ccJJHtj4C"></instance>
     </package>
     <package name="turquoise_internal/libinteraction/perception/newman/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20240719_RL1_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-perception-newman">
       <instance name="turquoise_internal/libinteraction/perception/newman/debug-symbols-arm64" id="HqTQ_B50RnZfrStbNBNwCR-sVqP0WrZm7CUEJgx3oasC"></instance>
@@ -311,23 +311,23 @@
     <package name="turquoise_internal/ml/openvx_nn_server/openvx_nn_server-debug-symbols-arm64" version="version:F32.202607291925" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-openvx_nn_server">
       <instance name="turquoise_internal/ml/openvx_nn_server/openvx_nn_server-debug-symbols-arm64" id="j3GfbyOqVdt_X_4tGkOzDVecysSMVzAYE_JSublYtMkC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
-      <instance name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64" id="qSNMdZAj3F45eL-nxSB9N8bw6skSlCPg-72MkIXZyz4C"></instance>
+    <package name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
+      <instance name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64" id="JpjqbvBIoHdPkLsSmNcagaN7XaG0fyUxYXay7KNfVusC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64/eng" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
-      <instance name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64/eng" id="NlxW_wRCZ1INuvZeA1qNF_Pq7WfIxOIKzkILiFOMRBoC"></instance>
+    <package name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64/eng" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
+      <instance name="turquoise_internal/ml_framework/elaine/debug-symbols-arm64/eng" id="rRBRM-I4qPevfjKX4oEYH1T05vOI4sCeK3UdaXyQkhIC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/newman/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
-      <instance name="turquoise_internal/ml_framework/newman/debug-symbols-arm64" id="8gvrz2RQKbjTDcx4-NmQnOxMfFhQ1l9BPS3BJX07mTEC"></instance>
+    <package name="turquoise_internal/ml_framework/newman/debug-symbols-arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
+      <instance name="turquoise_internal/ml_framework/newman/debug-symbols-arm64" id="13rx2MUdXkYGHGdQR_NURFmz_DR990eQtsstbefidUwC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/newman/debug-symbols-arm64/eng" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
-      <instance name="turquoise_internal/ml_framework/newman/debug-symbols-arm64/eng" id="inPCd729mwqFvnKOALtBrHw9WxgQDOKiWEzMgKFG-fgC"></instance>
+    <package name="turquoise_internal/ml_framework/newman/debug-symbols-arm64/eng" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-ml-framework">
+      <instance name="turquoise_internal/ml_framework/newman/debug-symbols-arm64/eng" id="nAvrx1OZwTRvig-89s36gNeAbeSNczkxtbp19MiewekC"></instance>
     </package>
-    <package name="turquoise_internal/nest_thread_controller_agent/release/debug-symbols-arm64" version="g3-revision:nest_thread_controller_agent_20261216_0100_B01" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-nest-thread-controller-agent">
-      <instance name="turquoise_internal/nest_thread_controller_agent/release/debug-symbols-arm64" id="XuIxHa9WKAhzaCdTpggPIe_oooPPaHePbJELkRhL3vkC"></instance>
+    <package name="turquoise_internal/nest_thread_controller_agent/release/debug-symbols-arm64" version="g3-revision:nest_thread_controller_agent_20261217_0100_B01" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-nest-thread-controller-agent">
+      <instance name="turquoise_internal/nest_thread_controller_agent/release/debug-symbols-arm64" id="xRL6eN3vNRnO6Z4J0aOSjieBFm34VvrDD3ZizqZY0okC"></instance>
     </package>
-    <package name="turquoise_internal/photon_agent/debug-symbols-arm64" version="g3-revision:photon_fuchsia_20261216_0100_B01" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-photon-agent">
-      <instance name="turquoise_internal/photon_agent/debug-symbols-arm64" id="eWViASnk5ThpuFfGUtM03xhMY2HzuZerLmYyJpw5XYYC"></instance>
+    <package name="turquoise_internal/photon_agent/debug-symbols-arm64" version="g3-revision:photon_fuchsia_20261217_0100_B01" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-photon-agent">
+      <instance name="turquoise_internal/photon_agent/debug-symbols-arm64" id="LDu8RDaQ1j3HBh4L8f04hcA0Z9vDfElBa_bCREnNfX4C"></instance>
     </package>
     <package name="turquoise_internal/wavesfx/waves_host/waves/debug-symbols-arm64" version="git_revision:c8c276c36ab7e4ca3a1721a9849e06eff854c422" path="prebuilt/.build-id" internal="true" attributes="debug-symbols,debug-symbols-arm64,debug-symbols-waves">
       <instance name="turquoise_internal/wavesfx/waves_host/waves/debug-symbols-arm64" id="Gd3ZcPmBpUs2zHeIZ9fMQWfx8hH2s11mneGRGXChsxMC"></instance>
@@ -342,23 +342,23 @@
     <package name="turquoise_internal/camera/camera-e2e-test-assets" version="EH8eADUqJvRKg7mgKg1syFm35Z8Wczal4rnd0Bzjm4wC" path="prebuilt/camera/camera_e2e_test_assets" internal="true"/>
     <package name="fuchsia_internal/camera/camera-gym-assets" version="QlF5mB8M4n7agTFPO_7B2biMIdm34G-cZMUKl18NXygC" path="prebuilt/camera/camera_gym_assets" internal="true" platforms="linux-amd64,linux-arm64"/>
     <package name="fuchsia_internal/firmware/camera/watermark" version="wLeXEAjROWrNYxYGtTYhDJV0AFpkTe1cP86Bqwt7C_0C" path="prebuilt/camera/watermark" internal="true" platforms="linux-amd64,linux-arm64"/>
-    <package name="fuchsia/prebuilt/bt-hci-virtual/arm64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/connectivity/bluetooth/bt-hci-virtual/arm64">
-      <instance name="fuchsia/prebuilt/bt-hci-virtual/arm64" id="d25lIue1v7sGRc5x30cCxr5FO7Jj3-NVdoIuvS4PTZkC"></instance>
+    <package name="fuchsia/prebuilt/bt-hci-virtual/arm64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/connectivity/bluetooth/bt-hci-virtual/arm64">
+      <instance name="fuchsia/prebuilt/bt-hci-virtual/arm64" id="gd2aFAx_xK-K_sCP5BUEa7K6I6EhkVAsnlzXk1VUVd8C"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-hci-virtual/riscv64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/connectivity/bluetooth/bt-hci-virtual/riscv64">
-      <instance name="fuchsia/prebuilt/bt-hci-virtual/riscv64" id="-d75HQvN3rlqS2hn4QUlSdybyj-bEaVjs7kDAyg3fkUC"></instance>
+    <package name="fuchsia/prebuilt/bt-hci-virtual/riscv64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/connectivity/bluetooth/bt-hci-virtual/riscv64">
+      <instance name="fuchsia/prebuilt/bt-hci-virtual/riscv64" id="ZJy2VH6KnHys9ZABt4gCdnFAv2-_x2oNUcrK5A53E2cC"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-hci-virtual/x86_64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/connectivity/bluetooth/bt-hci-virtual/x64">
-      <instance name="fuchsia/prebuilt/bt-hci-virtual/x86_64" id="Y-27FfCeP0-zblzkGaaIEaq_TGzYH_-wuIF3yYJ9HEkC"></instance>
+    <package name="fuchsia/prebuilt/bt-hci-virtual/x86_64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/connectivity/bluetooth/bt-hci-virtual/x64">
+      <instance name="fuchsia/prebuilt/bt-hci-virtual/x86_64" id="mA5PENpqyrDcdI_cBgA92MFnF9twgafUfdrSGL0DM4cC"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-host/arm64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/connectivity/bluetooth/bt-host/arm64">
-      <instance name="fuchsia/prebuilt/bt-host/arm64" id="kOSeQf5NYyXPHbMIPmcZUUbMgQrBMeXPOOu9mIrvcYwC"></instance>
+    <package name="fuchsia/prebuilt/bt-host/arm64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/connectivity/bluetooth/bt-host/arm64">
+      <instance name="fuchsia/prebuilt/bt-host/arm64" id="WjOnKTNmroxLAQqViPGXWAr18ILt9Z9UcyPDjNc8m8YC"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-host/riscv64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/connectivity/bluetooth/bt-host/riscv64">
-      <instance name="fuchsia/prebuilt/bt-host/riscv64" id="G5zYznR8A46OVYsPRXUYofxPcmf32_N8xgJbgFJRYtQC"></instance>
+    <package name="fuchsia/prebuilt/bt-host/riscv64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/connectivity/bluetooth/bt-host/riscv64">
+      <instance name="fuchsia/prebuilt/bt-host/riscv64" id="o2b6S-4ss7_9j2RqFZJiQI7rREQ4xq24ExEAf2pkjxYC"></instance>
     </package>
-    <package name="fuchsia/prebuilt/bt-host/x86_64" version="git_revision:e9000b0935a2df8e75a07215c8495e05a8bfcf2c" path="prebuilt/connectivity/bluetooth/bt-host/x64">
-      <instance name="fuchsia/prebuilt/bt-host/x86_64" id="jM0OwknCIZLK_xMoORspNrGsail4AX54fXkDOa1PU9kC"></instance>
+    <package name="fuchsia/prebuilt/bt-host/x86_64" version="git_revision:aa4d644b650bb6bc22c53973163f87d5b8619aa1" path="prebuilt/connectivity/bluetooth/bt-host/x64">
+      <instance name="fuchsia/prebuilt/bt-host/x86_64" id="kWBwfafcgObKiUqN-31jb8oI_sQ4lW2N2wMy4LWuIiUC"></instance>
     </package>
     <package name="fuchsia_internal/firmware/bluetooth/qualcomm_atheros" version="git_revision:7b5835fd37630d18ac0c755329172f6a17c1af29" path="prebuilt/connectivity/bluetooth/firmware/atheros" internal="true" platforms="linux-amd64,linux-arm64">
       <instance name="fuchsia_internal/firmware/bluetooth/qualcomm_atheros" id="b305ffcc0e7a340159203536e26ba58e6e987c94"></instance>
@@ -407,11 +407,11 @@
     <package name="fuchsia/cts/${platform}" version="git_revision:517b57997a89c0598eeb1f60bbc38aa5202c4fc3" path="prebuilt/cts/current_milestone/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
       <instance name="fuchsia/cts/linux-amd64" id="rtDLHB54QZPVlEuxzDBcbN6qzDpFxCx0fs8XrsleG_gC"></instance>
     </package>
-    <package name="turquoise_internal/duocore/release/arm64" version="g3-revision:libduocore_fuchsia_20261216_RC00" path="prebuilt/duocore/arch/arm64" internal="true">
-      <instance name="turquoise_internal/duocore/release/arm64" id="gXmuiCMOw9uKrrdNgPc-vkbPxbYeS_zDkMpOlHc2VW8C"></instance>
+    <package name="turquoise_internal/duocore/release/arm64" version="g3-revision:libduocore_fuchsia_20261217_RC00" path="prebuilt/duocore/arch/arm64" internal="true">
+      <instance name="turquoise_internal/duocore/release/arm64" id="8RHVs5gAj9C2zl_VbwcD5LGVSUM9Ag0wwI2G2QnFOFQC"></instance>
     </package>
-    <package name="turquoise_internal/duocore/release/x64" version="g3-revision:libduocore_fuchsia_20261216_RC00" path="prebuilt/duocore/arch/x64" internal="true">
-      <instance name="turquoise_internal/duocore/release/x64" id="J8IjrPA-tHJ7v_Ksj0t6Bihtjmm3zVQNjilnlC7nec0C"></instance>
+    <package name="turquoise_internal/duocore/release/x64" version="g3-revision:libduocore_fuchsia_20261217_RC00" path="prebuilt/duocore/arch/x64" internal="true">
+      <instance name="turquoise_internal/duocore/release/x64" id="URI1nxqP1QZC3eavgeDWdWP7rjJGEPVEEvzpwHkN2VQC"></instance>
     </package>
     <package name="fuchsia/firmware/arm-trusted-firmware-qemu-bios" version="version:arm-trusted-firmware=da738d5eae93af342fdc4995dd3c05acb4c9d757;u-boot=127a42c7257a6ffbbd1575ed1cbaa8f5408a44b3,1" path="prebuilt/firmware/arm-trusted-firmware-qemu-bios" platforms="linux-amd64,linux-arm64">
       <instance name="fuchsia/firmware/arm-trusted-firmware-qemu-bios" id="8kHGDbyUEhVbpAIFfkWqoAi1s-GWWxEBuwyej_WwozUC"></instance>
@@ -428,11 +428,11 @@
     <package name="fuchsia_internal/infra/images/nuc11/gbl_x86_64.efi" version="bid:13654890" path="prebuilt/infra/images/nuc11/gbl_x86_64.efi" internal="true">
       <instance name="fuchsia_internal/infra/images/nuc11/gbl_x86_64.efi" id="wx_FU720JlXfAW0kO8kGKYwyAQ5-eFWv13Qk08gYgpsC"></instance>
     </package>
-    <package name="fuchsia/infra/test_durations" version="version:20261216103029" path="prebuilt/infra/test_durations/fuchsia">
-      <instance name="fuchsia/infra/test_durations" id="QABd9rSsuYotK3ZNs-sJyPsk78DYmaOtezaavH4-D5MC"></instance>
+    <package name="fuchsia/infra/test_durations" version="version:20261217103025" path="prebuilt/infra/test_durations/fuchsia">
+      <instance name="fuchsia/infra/test_durations" id="OtvTHK-rIhHMRM3BXatCj5v0MssjAkSiuD18xA6MvVEC"></instance>
     </package>
-    <package name="fuchsia_internal/infra/test_durations" version="version:20261216103029" path="prebuilt/infra/test_durations/fuchsia_internal" internal="true">
-      <instance name="fuchsia_internal/infra/test_durations" id="anJEui1URgKGFeP_pTlvantCBLXZTsjO9DXinRjO-_IC"></instance>
+    <package name="fuchsia_internal/infra/test_durations" version="version:20261217103025" path="prebuilt/infra/test_durations/fuchsia_internal" internal="true">
+      <instance name="fuchsia_internal/infra/test_durations" id="F3d6fT6ug4Imz4f2i-E2vobUmGY1WqTAqdKXAumwowwC"></instance>
     </package>
     <package name="turquoise_internal/libperception/arm64" version="g3-revision:libperception_fuchsia_release_20261216_RL0_RC0" path="prebuilt/libperception/arm64" internal="true">
       <instance name="turquoise_internal/libperception/arm64" id="5SFWeB3Q3B1lajo3P4fHD87CHY8uaB8o4BsnVHbPwrQC"></instance>
@@ -472,35 +472,35 @@
     <package name="turquoise_internal/ml/tests_cfv2/ml_fct-arm64" version="version:1.49_202209291931" path="prebuilt/ml/tests_cfv2/arm64" internal="true">
       <instance name="turquoise_internal/ml/tests_cfv2/ml_fct-arm64" id="DM_MuqBAc7pJ2osXaXGiUGVXDGZ3Ggdh7WmPemvMGGAC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/elaine/arm64" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3/elaine/arm64" internal="true">
-      <instance name="turquoise_internal/ml_framework/elaine/arm64" id="pT7cqnwh1EdOx6dEh4DSBlSu9-8O6_C5UI8L2XEphl8C"></instance>
+    <package name="turquoise_internal/ml_framework/elaine/arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3/elaine/arm64" internal="true">
+      <instance name="turquoise_internal/ml_framework/elaine/arm64" id="yxdefdiTHW84NrppDdzF06yK8zh9skxWR_stQCaGIaQC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/elaine/x64" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3/elaine/x64" internal="true">
-      <instance name="turquoise_internal/ml_framework/elaine/x64" id="GciFJPPGvITTvoKdIU8JRgDZQkpsel5PlQpF6qLZYMIC"></instance>
+    <package name="turquoise_internal/ml_framework/elaine/x64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3/elaine/x64" internal="true">
+      <instance name="turquoise_internal/ml_framework/elaine/x64" id="ZKxfIR_7ByCZvDIbnF75Lk0997kbwZ70y7Lm8dTgsy4C"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/newman/arm64" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3/newman/arm64" internal="true">
-      <instance name="turquoise_internal/ml_framework/newman/arm64" id="AO1OjthT-nFc7eoxYH_zMJTTYUlC_0lZ_GujXuq9pHYC"></instance>
+    <package name="turquoise_internal/ml_framework/newman/arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3/newman/arm64" internal="true">
+      <instance name="turquoise_internal/ml_framework/newman/arm64" id="K-AqFnKAL_W3aNaqXmi0gwYK3dnO82T7SK9mzsfdR88C"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/newman/x64" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3/newman/x64" internal="true">
-      <instance name="turquoise_internal/ml_framework/newman/x64" id="WfJ3V_-L3WXpoiStIfGUE2UW7tnY5C-WdgXhIEHrHxwC"></instance>
+    <package name="turquoise_internal/ml_framework/newman/x64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3/newman/x64" internal="true">
+      <instance name="turquoise_internal/ml_framework/newman/x64" id="cOhS3cyV-oBe-tSFfsTe-DPLQVr6H_X687Nr0gnrXhMC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/elaine/arm64/eng" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3_eng/elaine/arm64" internal="true">
-      <instance name="turquoise_internal/ml_framework/elaine/arm64/eng" id="LYs2Mb6sTJyNzHJk_BX4fYoLlbUoFDS2PnyNHLsk6IUC"></instance>
+    <package name="turquoise_internal/ml_framework/elaine/arm64/eng" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3_eng/elaine/arm64" internal="true">
+      <instance name="turquoise_internal/ml_framework/elaine/arm64/eng" id="Qn7iZYMdblg4R-dw5k5ItEw7cvNaa17x9GF6CBpRVskC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/elaine/x64/eng" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3_eng/elaine/x64" internal="true">
-      <instance name="turquoise_internal/ml_framework/elaine/x64/eng" id="fpNaDp1UURU02_e_-fqtKZypx3q4L0Sb-Gx6GagN1vAC"></instance>
+    <package name="turquoise_internal/ml_framework/elaine/x64/eng" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3_eng/elaine/x64" internal="true">
+      <instance name="turquoise_internal/ml_framework/elaine/x64/eng" id="HvDB6Chb2rn6hcRWv-qdFmobXWbUQizGIEhWAG-NkjMC"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/newman/arm64/eng" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3_eng/newman/arm64" internal="true">
-      <instance name="turquoise_internal/ml_framework/newman/arm64/eng" id="RpFrvlrx0OIMgW1WfWHVLJcjXNQz6rSA3jfwdAVeNyQC"></instance>
+    <package name="turquoise_internal/ml_framework/newman/arm64/eng" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3_eng/newman/arm64" internal="true">
+      <instance name="turquoise_internal/ml_framework/newman/arm64/eng" id="0r2B8ubARiH8hDWKXegU1dWfCjUg2TM7H-FxrH-IgF0C"></instance>
     </package>
-    <package name="turquoise_internal/ml_framework/newman/x64/eng" version="g3-revision:turquoise_libinteraction_20261216_RL6_RC0" path="prebuilt/ml_framework_google3_eng/newman/x64" internal="true">
-      <instance name="turquoise_internal/ml_framework/newman/x64/eng" id="fXfa2fvxbznRAyBdsMOAUyD4I6zTzOKm2gPG8rQD-IQC"></instance>
+    <package name="turquoise_internal/ml_framework/newman/x64/eng" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/ml_framework_google3_eng/newman/x64" internal="true">
+      <instance name="turquoise_internal/ml_framework/newman/x64/eng" id="-HdybttqVYlgmXgHgsIRWbTOh5VKBWUpDam64T4heyYC"></instance>
     </package>
-    <package name="turquoise_internal/nest_thread_controller_agent/release/arm64" version="g3-revision:nest_thread_controller_agent_20261216_0100_B01" path="prebuilt/nest_thread_controller_agent/release/arm64" internal="true">
-      <instance name="turquoise_internal/nest_thread_controller_agent/release/arm64" id="JczCxJXArpbZwfKE_kBr6iDK3Ghw1MUlgAAgOnhcRSgC"></instance>
+    <package name="turquoise_internal/nest_thread_controller_agent/release/arm64" version="g3-revision:nest_thread_controller_agent_20261217_0100_B01" path="prebuilt/nest_thread_controller_agent/release/arm64" internal="true">
+      <instance name="turquoise_internal/nest_thread_controller_agent/release/arm64" id="C6KjOM3dLszrDryL77yASEejTP4iF9odfirgL6hHXygC"></instance>
     </package>
-    <package name="turquoise_internal/nest_thread_controller_agent/release/x64" version="g3-revision:nest_thread_controller_agent_20261216_0100_B01" path="prebuilt/nest_thread_controller_agent/release/x64" internal="true">
-      <instance name="turquoise_internal/nest_thread_controller_agent/release/x64" id="ksKk1xi2xTsUso0a1P6j-zHCkBOcJ1wgmSzyv9eNoQ4C"></instance>
+    <package name="turquoise_internal/nest_thread_controller_agent/release/x64" version="g3-revision:nest_thread_controller_agent_20261217_0100_B01" path="prebuilt/nest_thread_controller_agent/release/x64" internal="true">
+      <instance name="turquoise_internal/nest_thread_controller_agent/release/x64" id="nTVF7tTg6WlFYUhqaXkFaUCTz0q1dsA_eI2vC3BFJZoC"></instance>
     </package>
     <package name="turquoise_internal/ml/openvx_nn_server/openvx_nn_server-arm64" version="version:F32.202607291925" path="prebuilt/openvx_nn_server/arm64" internal="true">
       <instance name="turquoise_internal/ml/openvx_nn_server/openvx_nn_server-arm64" id="spRcFT3qZevL8YtAeXFw7rp2-iHJfbbK7cWXAtp8NpMC"></instance>
@@ -511,17 +511,17 @@
     <package name="turquoise_internal/libinteraction/perception/elaine/x64" version="g3-revision:turquoise_libinteraction_20240719_RL1_RC0" path="prebuilt/perception/perception_elaine/x64" internal="true">
       <instance name="turquoise_internal/libinteraction/perception/elaine/x64" id="5n9v4J8teBmcUCFtLzK4RVIXPmLBcVUsYjbZX22nNFMC"></instance>
     </package>
-    <package name="turquoise_internal/libinteraction/perception/estelle/arm64" version="g3-revision:turquoise_libinteraction_20261216_RL7_RC0" path="prebuilt/perception/perception_estelle/arm64" internal="true">
-      <instance name="turquoise_internal/libinteraction/perception/estelle/arm64" id="QmXWAfumgOhLrSgW025riCeUrEtmu5pQTQGZu04vtIcC"></instance>
+    <package name="turquoise_internal/libinteraction/perception/estelle/arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/perception/perception_estelle/arm64" internal="true">
+      <instance name="turquoise_internal/libinteraction/perception/estelle/arm64" id="bkHYUEam4S1e5wk08CvQwmDE7F8ZCDPeyWUSCUWcNBEC"></instance>
     </package>
-    <package name="turquoise_internal/libinteraction/perception/estelle-ml-framework/arm64" version="g3-revision:turquoise_libinteraction_20261216_RL7_RC0" path="prebuilt/perception/perception_estelle/ml_framework/arm64" internal="true">
-      <instance name="turquoise_internal/libinteraction/perception/estelle-ml-framework/arm64" id="QgQO0E6yprQjJCJMr0PxXA_OE3zC_k3w3iC4uqMcgDwC"></instance>
+    <package name="turquoise_internal/libinteraction/perception/estelle-ml-framework/arm64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/perception/perception_estelle/ml_framework/arm64" internal="true">
+      <instance name="turquoise_internal/libinteraction/perception/estelle-ml-framework/arm64" id="5KHErg8RkBLdLLXnJbDIQ0IUHs-F4c_QN0cSD2tA7HoC"></instance>
     </package>
-    <package name="turquoise_internal/libinteraction/perception/estelle-ml-framework/x64" version="g3-revision:turquoise_libinteraction_20261216_RL7_RC0" path="prebuilt/perception/perception_estelle/ml_framework/x64" internal="true">
-      <instance name="turquoise_internal/libinteraction/perception/estelle-ml-framework/x64" id="K-cP2yNUzbWRf7hYMSg_0QXB0LQrE8jcA-voHEyi0WUC"></instance>
+    <package name="turquoise_internal/libinteraction/perception/estelle-ml-framework/x64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/perception/perception_estelle/ml_framework/x64" internal="true">
+      <instance name="turquoise_internal/libinteraction/perception/estelle-ml-framework/x64" id="TEdvTFSEwgRhA_o2UIu4jwkIwUKyBecKlGlkeWUI_KIC"></instance>
     </package>
-    <package name="turquoise_internal/libinteraction/perception/estelle/x64" version="g3-revision:turquoise_libinteraction_20261216_RL7_RC0" path="prebuilt/perception/perception_estelle/x64" internal="true">
-      <instance name="turquoise_internal/libinteraction/perception/estelle/x64" id="sXkY6g_Sljr_7fbKpAtWE24ANvqOUawn0xUoH-19xMoC"></instance>
+    <package name="turquoise_internal/libinteraction/perception/estelle/x64" version="g3-revision:turquoise_libinteraction_20261217_RL0_RC0" path="prebuilt/perception/perception_estelle/x64" internal="true">
+      <instance name="turquoise_internal/libinteraction/perception/estelle/x64" id="Wq3gMTu6tcFu6Ea9WdHvIV1Dk0pqXP4RN7HOsmF0XEMC"></instance>
     </package>
     <package name="turquoise_internal/libinteraction/perception/newman/arm64" version="g3-revision:turquoise_libinteraction_20240719_RL1_RC0" path="prebuilt/perception/perception_newman/arm64" internal="true">
       <instance name="turquoise_internal/libinteraction/perception/newman/arm64" id="xRiXEuhGT_h6LcYtYRdqBRv8lxNASRbHUwY6qw331scC"></instance>
@@ -529,11 +529,11 @@
     <package name="turquoise_internal/libinteraction/perception/newman/x64" version="g3-revision:turquoise_libinteraction_20240719_RL1_RC0" path="prebuilt/perception/perception_newman/x64" internal="true">
       <instance name="turquoise_internal/libinteraction/perception/newman/x64" id="khxaxTjnXTShH2HqEP-TtPNplnozAaUKVh7jse53IzYC"></instance>
     </package>
-    <package name="turquoise_internal/photon_agent/arm64" version="g3-revision:photon_fuchsia_20261216_0100_B01" path="prebuilt/photon_agent/arm64" internal="true">
-      <instance name="turquoise_internal/photon_agent/arm64" id="i0NndxjcCZaX1lMdcbTaqNqyaawsWcjYf9GVCXfkVtIC"></instance>
+    <package name="turquoise_internal/photon_agent/arm64" version="g3-revision:photon_fuchsia_20261217_0100_B01" path="prebuilt/photon_agent/arm64" internal="true">
+      <instance name="turquoise_internal/photon_agent/arm64" id="r9qEDBb9TcxI6EvcJMhVdFRC73jvztVRjmv1igoBtLcC"></instance>
     </package>
-    <package name="turquoise_internal/photon_agent/x64" version="g3-revision:photon_fuchsia_20261216_0100_B01" path="prebuilt/photon_agent/x64" internal="true">
-      <instance name="turquoise_internal/photon_agent/x64" id="FzKzGLX1xGbo-RR57i4s7s3mHIusK-oADy7PNyIT6bUC"></instance>
+    <package name="turquoise_internal/photon_agent/x64" version="g3-revision:photon_fuchsia_20261217_0100_B01" path="prebuilt/photon_agent/x64" internal="true">
+      <instance name="turquoise_internal/photon_agent/x64" id="qlYa8kymS7MSuJQ1W5bMuBQKjv6jQT6PXBIjx40OXIsC"></instance>
     </package>
     <package name="fuchsia/prebuilt/proprietary/vendor/arm/libvulkan/libvulkan_arm_mali_g52_r0p0" version="git_revision:0cc9f63e7bec88eceef71c1efc64480ad3693db8" path="prebuilt/proprietary/vendor/arm/libvulkan_arm_g52_r0p0" internal="true">
       <instance name="fuchsia/prebuilt/proprietary/vendor/arm/libvulkan/libvulkan_arm_mali_g52_r0p0" id="8bHcAR8td8wgnpcuYZJTcamuTelkv559a75LIhk9ddIC"></instance>
@@ -553,8 +553,8 @@
     <package name="fuchsia/third_party/starnix/fuse-overlayfs-arm64" version="version:746960bdbe1b9abed91b8224d186941d5510a223" path="prebuilt/starnix/fuse-overlayfs-arm64">
       <instance name="fuchsia/third_party/starnix/fuse-overlayfs-arm64" id="vkPxpb-eQyLUERBn4IzScH7hhjrJbz6BRajhZNYT7DAC"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/bloom-assembly-inputs" version="bid:2@17247039" path="prebuilt/starnix/internal/bloom" internal="true">
-      <instance name="fuchsia_internal/starnix/bloom-assembly-inputs" id="Q5TuiohICnIDotr4wP2sL1N5QwTJPk2iGEybKpB0QuYC"></instance>
+    <package name="fuchsia_internal/starnix/bloom-assembly-inputs" version="bid:2@17261160" path="prebuilt/starnix/internal/bloom" internal="true">
+      <instance name="fuchsia_internal/starnix/bloom-assembly-inputs" id="uVPUACtuuhwZOdSf5vM44Ws3HVg6ijlAsrVQ_jIb1p0C"></instance>
     </package>
     <package name="fuchsia_internal/starnix/cf-blazer-x64-assembly-inputs" version="bid:2@17247039" path="prebuilt/starnix/internal/cuttlefish-blazer" internal="true">
       <instance name="fuchsia_internal/starnix/cf-blazer-x64-assembly-inputs" id="fJjtQO5I81bk3RPCNgLq2AQZoeieTOTrHdWdnatBOVEC"></instance>
@@ -565,8 +565,8 @@
     <package name="fuchsia_internal/starnix/cf-phone-arm64-assembly-inputs" version="bid:2@17247039" path="prebuilt/starnix/internal/cuttlefish-phone-arm64" internal="true">
       <instance name="fuchsia_internal/starnix/cf-phone-arm64-assembly-inputs" id="z4tuL4xnQqVuMqVasm7aZpW-w2eGuebc5U-Lxog2GOcC"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/gesha-assembly-inputs" version="bid:2@17247039" path="prebuilt/starnix/internal/gesha" internal="true">
-      <instance name="fuchsia_internal/starnix/gesha-assembly-inputs" id="jDwAon3WI6ngh2HuKaT8nsr4Erb3HnqZm8U4NLHk5mMC"></instance>
+    <package name="fuchsia_internal/starnix/gesha-assembly-inputs" version="bid:2@17261160" path="prebuilt/starnix/internal/gesha" internal="true">
+      <instance name="fuchsia_internal/starnix/gesha-assembly-inputs" id="Pe4oABb6-HnijbLcOAdss9zYey_Bs0I29jk3QfAAygwC"></instance>
     </package>
     <package name="fuchsia_internal/starnix/gki" version="z0Qwh8YEfcnRAQiJpc0vv-twpBQlDzvXyGSICt264C4C" path="prebuilt/starnix/internal/gki" internal="true"/>
     <package name="fuchsia_internal/starnix/iris-assembly-inputs" version="bid:2@17247039" path="prebuilt/starnix/internal/iris" internal="true">
@@ -575,17 +575,17 @@
     <package name="fuchsia_internal/starnix/iris-dev-assembly-inputs" version="bid:2@17247039" path="prebuilt/starnix/internal/iris-dev" internal="true">
       <instance name="fuchsia_internal/starnix/iris-dev-assembly-inputs" id="65ekCU8d-nYXgrA0hRWs5UjwWVvMGJGX0OCCKi3fHY4C"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/kernel-testing/android-amd64" version="bid:2@17245806" path="prebuilt/starnix/internal/kernel-testing/android-amd64" internal="true">
-      <instance name="fuchsia_internal/starnix/kernel-testing/android-amd64" id="qEEnhONEFpJ2LSWzcVrNZc9NL7KJnv4vLMZrDcNTW2wC"></instance>
+    <package name="fuchsia_internal/starnix/kernel-testing/android-amd64" version="bid:2@17259600" path="prebuilt/starnix/internal/kernel-testing/android-amd64" internal="true">
+      <instance name="fuchsia_internal/starnix/kernel-testing/android-amd64" id="dXJCL6eZC6Sq1e5uQZKbv0GuNcSsDzBGlInDpeEIiE4C"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/kernel-testing/android-arm64" version="bid:2@17245806" path="prebuilt/starnix/internal/kernel-testing/android-arm64" internal="true">
-      <instance name="fuchsia_internal/starnix/kernel-testing/android-arm64" id="7UYjZlSqaTBddlKjm70TWAmQcBQD3UlIMnqvyxIy_d0C"></instance>
+    <package name="fuchsia_internal/starnix/kernel-testing/android-arm64" version="bid:2@17259600" path="prebuilt/starnix/internal/kernel-testing/android-arm64" internal="true">
+      <instance name="fuchsia_internal/starnix/kernel-testing/android-arm64" id="6UUO_ajlqyGs0rIX_dFrR8T_bSg0c1IpkI1XeGqKTugC"></instance>
     </package>
     <package name="fuchsia_internal/starnix/selinux-image-amd64" version="build:dbe11951-86cc-4f2a-9702-eff32c66daf5" path="prebuilt/starnix/internal/selinux-amd64" internal="true">
       <instance name="fuchsia_internal/starnix/selinux-image-amd64" id="ygONU4OF4RjGbK-Np72FGYwuzOc4pPq38kJlFEXJTrMC"></instance>
     </package>
-    <package name="fuchsia_internal/starnix/starfish-arm64" version="bid:2@17247776" path="prebuilt/starnix/internal/starfish-arm64" internal="true">
-      <instance name="fuchsia_internal/starnix/starfish-arm64" id="LIRazOBw85QMdmJyd6ZJ7EvT47D-vIQudtCc_xIEktYC"></instance>
+    <package name="fuchsia_internal/starnix/starfish-arm64" version="bid:2@17262063" path="prebuilt/starnix/internal/starfish-arm64" internal="true">
+      <instance name="fuchsia_internal/starnix/starfish-arm64" id="t0xDoWSLjrQjUN6LldQoJjFGhGGAATYtUjA_-J228w4C"></instance>
     </package>
     <package name="fuchsia/third_party/starnix/linux-amd64" version="version:debian-sid-glibc-2.41-6" path="prebuilt/starnix/linux-amd64">
       <instance name="fuchsia/third_party/starnix/linux-amd64" id="sj2p7OFlbalx4_oTTGZ6R5WafRTd6i2Huwh5eh8weT8C"></instance>
@@ -663,60 +663,60 @@
     <package name="fuchsia/third_party/3pp/buildifier/${platform}" version="version:2@10.2.0.1" path="prebuilt/third_party/buildifier/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
       <instance name="fuchsia/third_party/3pp/buildifier/linux-amd64" id="bMuaQ7WXu7UR-RXgRbjo5ARVjKoDEWs7PsKmugbagJEC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/cast_runner" version="version:162.0.8220.0" path="prebuilt/third_party/cast_runner_nest_sd/arch/arm64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/cast_runner" id="DQ5y-meAeBNlMj-lHR-ZLnEZBns52XlzaNRCiTTyitgC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/cast_runner" version="version:162.0.8222.0" path="prebuilt/third_party/cast_runner_nest_sd/arch/arm64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/cast_runner" id="Hb0fQRsDjcoufrtiXXjwcjN_N89061mu1VfRcQKe9GMC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/cast_runner" version="version:162.0.8220.0" path="prebuilt/third_party/cast_runner_nest_sd/arch/x64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/cast_runner" id="60MPjj15k0TPd0x2Ji2twY8IsT50uTHzj0vvl6XU35oC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/cast_runner" version="version:162.0.8222.0" path="prebuilt/third_party/cast_runner_nest_sd/arch/x64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/cast_runner" id="JBCqc6CJkqaYu4NUhtSsc4J_HPsj45dtYFGA1oWlv1AC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/cast_runner" version="version:162.0.8220.0" path="prebuilt/third_party/cast_runner_nest_sd_perf/arch/arm64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/cast_runner" id="xpaPod-TnU1QAr8s2gHismiq1e46gRf63e4KzXRP7XgC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/cast_runner" version="version:162.0.8222.0" path="prebuilt/third_party/cast_runner_nest_sd_perf/arch/arm64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/cast_runner" id="R1VQzkfOSO9mHWh5URrSv6_GnhWsTz8uOhMhEA4ISgEC"></instance>
     </package>
     <package name="fuchsia/third_party/3pp/checkpolicy/${platform}" version="version:2@3.12" path="prebuilt/third_party/checkpolicy/{{.OS}}-{{.Arch}}" platforms="linux-amd64,linux-arm64">
       <instance name="fuchsia/third_party/3pp/checkpolicy/linux-amd64" id="lt-ONg0ggKXXxKKzX3IM-zM-zUV7yC_8yZLQ7oo3St8C"></instance>
       <instance name="fuchsia/third_party/3pp/checkpolicy/linux-arm64" id="g3J0JukfOPCFCbS91uEDUp67y05_LHh1f64lVzzI5bIC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ambienttempagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/ambienttempagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/ambienttempagent-arm64" id="H8rWYpPFffhfJzsLLCj9YXtmiA1NVfJOa98dnPJ_ZFIC"></instance>
+    <package name="chromecast/fuchsia/ambienttempagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/ambienttempagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/ambienttempagent-arm64" id="w_Ir287ihHSXIiMuJ64GgCy5WfOiZ-QCOXghmgC3rb0C"></instance>
     </package>
-    <package name="chromecast/fuchsia/ambienttempagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/ambienttempagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/ambienttempagent-amd64" id="hjpxR3VgfSSUYUbAmFLTIqFltpvqzn4ac-fWuEZDtIkC"></instance>
+    <package name="chromecast/fuchsia/ambienttempagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/ambienttempagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/ambienttempagent-amd64" id="n3s9ryVPvDJjpDy2GDZI2_MjJY8gCMQgvhcXdP9T7AYC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/castagent-arm64" id="9R_YMwUzE4Hf91-hOG2jON105kWxJQejxo6LVdfooAkC"></instance>
+    <package name="chromecast/fuchsia/castagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/castagent-arm64" id="by0IEBq59t4DkgCx9kt8VaETA5Xw31fzJRQfKLMwJ9EC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/castagent-amd64" id="6DhddKXT1GE4Mj3BanXyPFATpE_OpOBCK6p8jUdDWlgC"></instance>
+    <package name="chromecast/fuchsia/castagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/castagent-amd64" id="0eFaKDpE248z1FXxwu4Xt0wdVP36NbtoOnLy2gUe6TwC"></instance>
     </package>
-    <package name="chromecast/fuchsia/auroraagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/auroraagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/auroraagent-arm64" id="eM89SJ7ZV-5_HXyktFKVK8tbLYpQlV9jBTdL-UVgXQ0C"></instance>
+    <package name="chromecast/fuchsia/auroraagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/auroraagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/auroraagent-arm64" id="lO9GAwr9ujS-ibU_YguStDzsSWbQX7hN4c6cSdan1IYC"></instance>
     </package>
-    <package name="chromecast/fuchsia/auroraagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/auroraagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/auroraagent-amd64" id="O4IYreKqkhmd8943eg-3-uC6TWsEOd-A1Bdko9ETz_UC"></instance>
+    <package name="chromecast/fuchsia/auroraagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/auroraagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/auroraagent-amd64" id="xm8AQ-Pgqpvyhpu9wAkMlBghFcREAXSptjEUgIKBsAIC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castaudioeffects-arm64" version="version:568334" path="prebuilt/third_party/chromecast/castaudioeffects/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/castaudioeffects-arm64" id="vvcwKkOmwyUnW5WPiFCXIR-sIe1JRhqMxOh8PTCIKK4C"></instance>
+    <package name="chromecast/fuchsia/castaudioeffects-arm64" version="version:568398" path="prebuilt/third_party/chromecast/castaudioeffects/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/castaudioeffects-arm64" id="5PwDJ7ruJIHXiNI1ZYZWcqrb4s_81gPm0TKLoYYF240C"></instance>
     </package>
-    <package name="chromecast/fuchsia/castaudioeffects-amd64" version="version:568334" path="prebuilt/third_party/chromecast/castaudioeffects/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/castaudioeffects-amd64" id="tJpUYdpLfdsxEFVlQ2FkzdBJYlHHSmuY9TRESs2L1XYC"></instance>
+    <package name="chromecast/fuchsia/castaudioeffects-amd64" version="version:568398" path="prebuilt/third_party/chromecast/castaudioeffects/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/castaudioeffects-amd64" id="Kvqdva6No3qB_apB3-Gdhmas6rLcGUh9xXhE9Pubje8C"></instance>
     </package>
-    <package name="chromecast/fuchsia/colortintservice-arm64" version="version:568334" path="prebuilt/third_party/chromecast/colortintservice/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/colortintservice-arm64" id="4zN_lDnnYc1hUuQ7bvlnBcVfxrV6L_GJob9Cmk8pFcQC"></instance>
+    <package name="chromecast/fuchsia/colortintservice-arm64" version="version:568398" path="prebuilt/third_party/chromecast/colortintservice/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/colortintservice-arm64" id="790RBZDudttuDCdr9JM7bZ6Jj9W48N-OstTuZvL4WI4C"></instance>
     </package>
-    <package name="chromecast/fuchsia/colortintservice-amd64" version="version:568334" path="prebuilt/third_party/chromecast/colortintservice/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/colortintservice-amd64" id="fPeyUICPbcceOwxxzQX6SNna8HUTamA3-k00Z794YfcC"></instance>
+    <package name="chromecast/fuchsia/colortintservice-amd64" version="version:568398" path="prebuilt/third_party/chromecast/colortintservice/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/colortintservice-amd64" id="hEZ4FSqTgED2FpLZrd1qKobeBafzTYrkev9GFiGAeUsC"></instance>
     </package>
-    <package name="chromecast/fuchsia/commsagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/commsagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/commsagent-arm64" id="nySJt7Ky10hfbMT3Cons7GELEKLlgpudn1brngiodaYC"></instance>
+    <package name="chromecast/fuchsia/commsagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/commsagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/commsagent-arm64" id="BQni82rqCYT5benos9C7R2kGExrFdkvZtFST7spZZaEC"></instance>
     </package>
-    <package name="chromecast/fuchsia/commsagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/commsagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/commsagent-amd64" id="-hdKFY-4sYwoyN6uPlQKI-hQLyU71Rs2oCCaK_9ji8cC"></instance>
+    <package name="chromecast/fuchsia/commsagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/commsagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/commsagent-amd64" id="4LaIoRK-YnRDDWWtFI2z47GbJIXX7FUiguKwdV1M04MC"></instance>
     </package>
-    <package name="chromecast/fuchsia/conciergeagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/conciergeagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/conciergeagent-arm64" id="MvBV0evx-iTIXAIwYsGuD-CzCjNss7xS6pksWNuFxk4C"></instance>
+    <package name="chromecast/fuchsia/conciergeagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/conciergeagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/conciergeagent-arm64" id="SxQYoFezJGufhnkYHUItVMhd2AMwQ4OwMG3qig0ko4YC"></instance>
     </package>
-    <package name="chromecast/fuchsia/conciergeagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/conciergeagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/conciergeagent-amd64" id="_jpmjsFI46sdcsoBXXT2zm1-aXKRh-oFW07XUexXpGYC"></instance>
+    <package name="chromecast/fuchsia/conciergeagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/conciergeagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/conciergeagent-amd64" id="W_hajUM86jXWTMmOq4xZ4Jg9hrDB1SDx1t2PZdnTeqAC"></instance>
     </package>
     <package name="chromecast/fuchsia/datacollection-arm64" version="version:468758" path="prebuilt/third_party/chromecast/datacollection/arch/arm64" internal="true">
       <instance name="chromecast/fuchsia/datacollection-arm64" id="2WyULEvhvNV6KByB5OtQb_4jWnlH9bxnr0zTcRHHyPMC"></instance>
@@ -724,92 +724,92 @@
     <package name="chromecast/fuchsia/datacollection-amd64" version="version:468758" path="prebuilt/third_party/chromecast/datacollection/arch/x64" internal="true">
       <instance name="chromecast/fuchsia/datacollection-amd64" id="9i9GzIKYAYppdhTqHXbBH_9rAoNqcswFXwaOGg4tvTMC"></instance>
     </package>
-    <package name="chromecast/fuchsia/fuchsiaselinaagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/fuchsiaselinaagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/fuchsiaselinaagent-arm64" id="MTCa9DEdPgVkCTtawXqGxlQvuDo8qs8_T6fkQoGiSfYC"></instance>
+    <package name="chromecast/fuchsia/fuchsiaselinaagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/fuchsiaselinaagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/fuchsiaselinaagent-arm64" id="Bt_hL6wdqT0rjB7gKPw6nd-k2o6nJjSfOlL0FA8YpkEC"></instance>
     </package>
-    <package name="chromecast/fuchsia/fuchsiaselinaagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/fuchsiaselinaagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/fuchsiaselinaagent-amd64" id="6VZtQ5G6su4Am6jcu44oKrwz6wkLHydn3JYePJFAfooC"></instance>
+    <package name="chromecast/fuchsia/fuchsiaselinaagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/fuchsiaselinaagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/fuchsiaselinaagent-amd64" id="guQfmYeDlwKmMW2wdkQCaYYnNev0ZkkwnmJagiAvnZkC"></instance>
     </package>
-    <package name="chromecast/fuchsia/nestpolicyagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/nestpolicyagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/nestpolicyagent-arm64" id="9OFICIx7Kg_g5nVCqMlXZdlG9B3HzVVS_5fXLW1Ot8AC"></instance>
+    <package name="chromecast/fuchsia/nestpolicyagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/nestpolicyagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/nestpolicyagent-arm64" id="LJqflQkynkzrISzzhpN77WfTct1on1zrmSxaRB8osGsC"></instance>
     </package>
-    <package name="chromecast/fuchsia/nestpolicyagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/nestpolicyagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/nestpolicyagent-amd64" id="yIw1d07GFWpy0FPK5PHsIGvegce-WX0c5NoR1mePNMYC"></instance>
+    <package name="chromecast/fuchsia/nestpolicyagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/nestpolicyagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/nestpolicyagent-amd64" id="0zQWfuKB2e0yhPjQlIqxavAh1nYRaz7OBmimhCEeQuEC"></instance>
     </package>
-    <package name="chromecast/fuchsia/prefcontrolagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/prefcontrolagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/prefcontrolagent-arm64" id="W043KjTSRPd7RQHG03APLr5tKqBnYugDHN9OiC2e_xEC"></instance>
+    <package name="chromecast/fuchsia/prefcontrolagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/prefcontrolagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/prefcontrolagent-arm64" id="9ZUD0D4-X7jO5trhhGe5c1C7e-DWWuWDfPJSV-u2HI8C"></instance>
     </package>
-    <package name="chromecast/fuchsia/prefcontrolagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/prefcontrolagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/prefcontrolagent-amd64" id="jrOFjp-8HC76I-YlTcvxttoonygM3GpV3yu9kGStUiYC"></instance>
+    <package name="chromecast/fuchsia/prefcontrolagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/prefcontrolagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/prefcontrolagent-amd64" id="Q6RptnO6foZFENaltC7YExibTiRiL2xWUol29sQJ5YAC"></instance>
     </package>
-    <package name="chromecast/fuchsia/presenceagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/presenceagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/presenceagent-arm64" id="hNYhecoomtv5SRwImiD2WvZb-jx9W2-_EF0rl4Z_R2cC"></instance>
+    <package name="chromecast/fuchsia/presenceagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/presenceagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/presenceagent-arm64" id="qdP-8cC2bNUO8lfVMj5VDB6luvrNRjJPjpL5dfwGU0AC"></instance>
     </package>
-    <package name="chromecast/fuchsia/presenceagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/presenceagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/presenceagent-amd64" id="914_isPJfxX97wlvz-2bs3QSE0uG4sMAVZOy6A6wjLQC"></instance>
+    <package name="chromecast/fuchsia/presenceagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/presenceagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/presenceagent-amd64" id="5GtJee_BHU7mx-paoZQ4Q0lY5Qk1-7PPxgnfucmHjbkC"></instance>
     </package>
-    <package name="chromecast/fuchsia/reconnectagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/reconnectagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/reconnectagent-arm64" id="xfGKGYzIu7-KxynFUqNGGSVgRkuQ66eB7Gzl0tbD65oC"></instance>
+    <package name="chromecast/fuchsia/reconnectagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/reconnectagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/reconnectagent-arm64" id="f9VBITcy6Lrt1cCwRww2r8-vYAS1DvZ0MukqBrk4O3wC"></instance>
     </package>
-    <package name="chromecast/fuchsia/reconnectagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/reconnectagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/reconnectagent-amd64" id="pjEaOdbhafSqWwdWW2wWPObLTnZwp9_eNVrRPz9pB9IC"></instance>
+    <package name="chromecast/fuchsia/reconnectagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/reconnectagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/reconnectagent-amd64" id="eDwNDuGpRpAvtOTFwTgmHyprWsHJ9K6fpvvfD-73LhoC"></instance>
     </package>
     <package name="chromecast/fuchsia/sounds" version="version:5" path="prebuilt/third_party/chromecast/sounds" internal="true">
       <instance name="chromecast/fuchsia/sounds" id="znM2My5IrwUqhG7ZkCtz4M5gVJ9VJz2uCpjKzvDE6SYC"></instance>
     </package>
-    <package name="chromecast/fuchsia/stellaragent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/stellaragent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/stellaragent-arm64" id="Gf_p8LibAsKPvIOH695hLnk3v53d3_hPbKNk3GfUaEUC"></instance>
+    <package name="chromecast/fuchsia/stellaragent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/stellaragent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/stellaragent-arm64" id="jjPSXJxTEiPx5UGeCKzJwuM7MnTdya9LaZd9-t6yjVIC"></instance>
     </package>
-    <package name="chromecast/fuchsia/stellaragent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/stellaragent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/stellaragent-amd64" id="J7L16uYI8e8wpcYJCDwug2frbBGvjGgiW_tTje2NK9cC"></instance>
+    <package name="chromecast/fuchsia/stellaragent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/stellaragent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/stellaragent-amd64" id="-OqOl5x-AENjvOv3iVVTWmW_lJhQsh_UQ1fgNBsx3VQC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ultrasoundagent-arm64" version="version:568334" path="prebuilt/third_party/chromecast/ultrasoundagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/ultrasoundagent-arm64" id="j6_3moXEq4WCQVXrk9FLYMz6sTPKSTWsar-peU4Zps0C"></instance>
+    <package name="chromecast/fuchsia/ultrasoundagent-arm64" version="version:568398" path="prebuilt/third_party/chromecast/ultrasoundagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/ultrasoundagent-arm64" id="Ud1-eBASHwhpnS0sRofmY9apgyO695y0C0frXzQNUZoC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ultrasoundagent-amd64" version="version:568334" path="prebuilt/third_party/chromecast/ultrasoundagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/ultrasoundagent-amd64" id="xfqlcNI8qbumn9PVS9wLviAQ2zE1oNkViX2krX_xnGEC"></instance>
+    <package name="chromecast/fuchsia/ultrasoundagent-amd64" version="version:568398" path="prebuilt/third_party/chromecast/ultrasoundagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/ultrasoundagent-amd64" id="UrHnZCozsydHxVLedYImWrGZShAkgbO4lvEq6tbJc5YC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ambienttempagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/ambienttempagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/ambienttempagent-eng-arm64" id="IKW8fEmQLxvN3RNsM9iG0tZVYrVm6oMPxlxFrdpETGkC"></instance>
+    <package name="chromecast/fuchsia/ambienttempagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/ambienttempagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/ambienttempagent-eng-arm64" id="_FfkBqj33a3BQv_12cLmbWN6gmGTzkDtr4HSoqk7ySIC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ambienttempagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/ambienttempagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/ambienttempagent-eng-amd64" id="n2_upgHmhd5Fhy2-2b6Ry6u-F6moRPfwGcTiXwXA4KwC"></instance>
+    <package name="chromecast/fuchsia/ambienttempagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/ambienttempagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/ambienttempagent-eng-amd64" id="fAIrv-HIr_A04Hb9yOtwzHNGIWevDuzA2uek0Pepcr4C"></instance>
     </package>
-    <package name="chromecast/fuchsia/castagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/castagent-eng-arm64" id="CuYIarMofM6_ttl-s_zSRXC3FG5KWgw4Mv0v5WnLwBoC"></instance>
+    <package name="chromecast/fuchsia/castagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/castagent-eng-arm64" id="Wk9N0j_FYypcPxKMmyKxmR0kKClpLPRpcqJR0H5VJm4C"></instance>
     </package>
-    <package name="chromecast/fuchsia/castagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/castagent-eng-amd64" id="PEUO5uecRz8D86ByXhNq5OafJtKM_SLdDY61W8LdIhUC"></instance>
+    <package name="chromecast/fuchsia/castagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/castagent-eng-amd64" id="kxcU2J-sJmSB9RehbN0lMzrc7cDm1aun3MHECRHvJzAC"></instance>
     </package>
-    <package name="chromecast/fuchsia/auroraagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/auroraagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/auroraagent-eng-arm64" id="SnBfnJ0toltCxLxnRhzcuuUa-mRI-Rv7ZcMrCfq1-0wC"></instance>
+    <package name="chromecast/fuchsia/auroraagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/auroraagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/auroraagent-eng-arm64" id="Xzc0Db5eMXTYyQzu467KLMhlU9105jOaPEcvveAP_1UC"></instance>
     </package>
-    <package name="chromecast/fuchsia/auroraagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/auroraagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/auroraagent-eng-amd64" id="ULhsfsFWpyCEc5oK5yhZpPp22xKuTUOQImcpHLlRqtwC"></instance>
+    <package name="chromecast/fuchsia/auroraagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/auroraagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/auroraagent-eng-amd64" id="IYBOM5wRk-9bTiozuSBQuJBz5CTjC4Bj7INU3OWiHcUC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castaudioeffects-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/castaudioeffects/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/castaudioeffects-eng-arm64" id="scRSHC1X1HI4XgKOjLahdjVr1bhVQr2cjRE2bAvfum0C"></instance>
+    <package name="chromecast/fuchsia/castaudioeffects-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/castaudioeffects/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/castaudioeffects-eng-arm64" id="AllrP9GgH8WjTlU5_3jYvp8j2SHKspKHCV0GMPGjwmAC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castaudioeffects-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/castaudioeffects/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/castaudioeffects-eng-amd64" id="sRZIru4lwTZcotXshagR7ACA4LgcWMsAj-_rMOyltU4C"></instance>
+    <package name="chromecast/fuchsia/castaudioeffects-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/castaudioeffects/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/castaudioeffects-eng-amd64" id="0uMg5HJCK71XES3YDCZEhMuJc6BcqHSAyPy6Y3AfJDYC"></instance>
     </package>
-    <package name="chromecast/fuchsia/colortintservice-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/colortintservice/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/colortintservice-eng-arm64" id="IjLWggGDCB1EMwEo5kUIaI1VBAy5h-WRA4IWcmsvAf8C"></instance>
+    <package name="chromecast/fuchsia/colortintservice-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/colortintservice/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/colortintservice-eng-arm64" id="iMe9ixKducJMWHTck36ErSgSn0Jt5vBA_5iucuNUquEC"></instance>
     </package>
-    <package name="chromecast/fuchsia/colortintservice-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/colortintservice/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/colortintservice-eng-amd64" id="NqTkf4MlGO6j9sop7oNVX3H4gHTlMNl2CyDKgtJmtRsC"></instance>
+    <package name="chromecast/fuchsia/colortintservice-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/colortintservice/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/colortintservice-eng-amd64" id="a82ubpWdqKuWq7ODDskdfgnr1vs-QrdeJeGomrV-bMgC"></instance>
     </package>
-    <package name="chromecast/fuchsia/commsagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/commsagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/commsagent-eng-arm64" id="pBVHuzxI8EIEnNF6yXHK1tjqt9ExhDye5eZMF5j56OUC"></instance>
+    <package name="chromecast/fuchsia/commsagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/commsagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/commsagent-eng-arm64" id="Wu19FQ66s2zqxcg2pu4PMztLseiiUhqEfRxsFnctl0gC"></instance>
     </package>
-    <package name="chromecast/fuchsia/commsagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/commsagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/commsagent-eng-amd64" id="GDtZj5NCPP26WpZybYD99xfJSi3GNC84x1qN19a0VusC"></instance>
+    <package name="chromecast/fuchsia/commsagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/commsagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/commsagent-eng-amd64" id="rckk_5EzaxnbBfa1JqmB3BtUp4SLfifCfJZr6DIvrxIC"></instance>
     </package>
-    <package name="chromecast/fuchsia/conciergeagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/conciergeagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/conciergeagent-eng-arm64" id="B8x1t0OuLqAoq31V6I1pHM1B4MQMOU_tOko7uivfZzgC"></instance>
+    <package name="chromecast/fuchsia/conciergeagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/conciergeagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/conciergeagent-eng-arm64" id="T28BjdixYADaSTtlgDxIOINAnXaQVOjrdp-vvcM9AaEC"></instance>
     </package>
-    <package name="chromecast/fuchsia/conciergeagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/conciergeagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/conciergeagent-eng-amd64" id="qBHnzUv2DKli1AfXaOuJGlWX9BJa7TcZ_9SrycEdHkAC"></instance>
+    <package name="chromecast/fuchsia/conciergeagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/conciergeagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/conciergeagent-eng-amd64" id="_6f4CxBtstNLmFzYt8awjGbq4TDu5jtwTA3I3HlU9-4C"></instance>
     </package>
     <package name="chromecast/fuchsia/datacollection-eng-arm64" version="version:468758" path="prebuilt/third_party/chromecast_eng/datacollection/arch/arm64" internal="true">
       <instance name="chromecast/fuchsia/datacollection-eng-arm64" id="zJ-7iJGADfasM9_ANoS7KIR4XczUrWSLBx1lJhhJKSoC"></instance>
@@ -817,83 +817,83 @@
     <package name="chromecast/fuchsia/datacollection-eng-amd64" version="version:468758" path="prebuilt/third_party/chromecast_eng/datacollection/arch/x64" internal="true">
       <instance name="chromecast/fuchsia/datacollection-eng-amd64" id="gUYAL_h4H6Mvd3oYbuKbxvQ78_D-9FLENUphqtc1WLwC"></instance>
     </package>
-    <package name="chromecast/fuchsia/fuchsiaselinaagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/fuchsiaselinaagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/fuchsiaselinaagent-eng-arm64" id="8rVFsH9qWqij_zeo2QaOaSZ2rua3x23gtJgRgB1PGukC"></instance>
+    <package name="chromecast/fuchsia/fuchsiaselinaagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/fuchsiaselinaagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/fuchsiaselinaagent-eng-arm64" id="c-ZFPE404KmhQzOlh0NuiVPj3xBTu30P8OMvii11xXMC"></instance>
     </package>
-    <package name="chromecast/fuchsia/fuchsiaselinaagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/fuchsiaselinaagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/fuchsiaselinaagent-eng-amd64" id="cG_NTWh78i4_WAxgZGvg9v3z4Do5cJCatQYc4ppoNWgC"></instance>
+    <package name="chromecast/fuchsia/fuchsiaselinaagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/fuchsiaselinaagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/fuchsiaselinaagent-eng-amd64" id="NQ9FKNRZtHCWh3VaTyqHS0VvutGWmUCRIn0nt3Kh6ZoC"></instance>
     </package>
-    <package name="chromecast/fuchsia/nestpolicyagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/nestpolicyagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/nestpolicyagent-eng-arm64" id="zDXEpxBQKZajRMXv9x2wLB5-a-2nDcY8pscJPYPfLhYC"></instance>
+    <package name="chromecast/fuchsia/nestpolicyagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/nestpolicyagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/nestpolicyagent-eng-arm64" id="Kusl62qU48gDGoyZivX4Ymnxe49Y0hAMstNgDk9qTk4C"></instance>
     </package>
-    <package name="chromecast/fuchsia/nestpolicyagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/nestpolicyagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/nestpolicyagent-eng-amd64" id="cD6yvCNqAv0RPlBcjLhapr2sfNtPCrEeTIMU4vTuP6gC"></instance>
+    <package name="chromecast/fuchsia/nestpolicyagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/nestpolicyagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/nestpolicyagent-eng-amd64" id="hyF4XCcXeZ4GF75BFf0gxREnO_76zECJC7lu-Ri-rcsC"></instance>
     </package>
-    <package name="chromecast/fuchsia/prefcontrolagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/prefcontrolagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/prefcontrolagent-eng-arm64" id="PfQmCGdnIlkI8DXbTxF6-9eTJdDP6gdY4cQh9UxXNJMC"></instance>
+    <package name="chromecast/fuchsia/prefcontrolagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/prefcontrolagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/prefcontrolagent-eng-arm64" id="iknzp0cbuSBFKcWTQWnUXM9b7uH_aRNNmCZ1RVmYxsQC"></instance>
     </package>
-    <package name="chromecast/fuchsia/prefcontrolagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/prefcontrolagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/prefcontrolagent-eng-amd64" id="y8FAQtPD0SV2TKHKXhDpcXB9NMC0v2pu3sXvLtIDKwkC"></instance>
+    <package name="chromecast/fuchsia/prefcontrolagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/prefcontrolagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/prefcontrolagent-eng-amd64" id="mCR0t_9xPrv3CsNEjS3WbCr28nKGPi4tDDBDtOqHqocC"></instance>
     </package>
-    <package name="chromecast/fuchsia/presenceagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/presenceagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/presenceagent-eng-arm64" id="553V3vF9z997HbhMIqfn2wgJy0p3Ud1xi0Hm7Tbb9GIC"></instance>
+    <package name="chromecast/fuchsia/presenceagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/presenceagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/presenceagent-eng-arm64" id="joUBq-cq-URBL3_w4kCnFz-yhAKFnePMQNJW63TYvrMC"></instance>
     </package>
-    <package name="chromecast/fuchsia/presenceagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/presenceagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/presenceagent-eng-amd64" id="650ZE6BsZghNiDh3aBq0Yj2YbMRIhIxnmD06P2FFg9IC"></instance>
+    <package name="chromecast/fuchsia/presenceagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/presenceagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/presenceagent-eng-amd64" id="9IjLmrb7obCl_A_ezbXrsEcctpOWUkaVnF0YPzsISYAC"></instance>
     </package>
-    <package name="chromecast/fuchsia/reconnectagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/reconnectagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/reconnectagent-eng-arm64" id="VpA2ss-CqtxdJMFENFyuesepAIzLt2ECv9RxPU5ikUQC"></instance>
+    <package name="chromecast/fuchsia/reconnectagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/reconnectagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/reconnectagent-eng-arm64" id="YCCAyBhQDt2QP5h91_nw2NdfymIjc8EdbzJ_TLqE49kC"></instance>
     </package>
-    <package name="chromecast/fuchsia/reconnectagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/reconnectagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/reconnectagent-eng-amd64" id="YfJETKwBPrgloaC0WZ63G_-Ohu2uwRn-ouz7lHgJqs4C"></instance>
+    <package name="chromecast/fuchsia/reconnectagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/reconnectagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/reconnectagent-eng-amd64" id="_37hJAtU7fRe4BdsHJofAVdqSTyMZlf8XaO7F4rd0MkC"></instance>
     </package>
-    <package name="chromecast/fuchsia/stellaragent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/stellaragent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/stellaragent-eng-arm64" id="zviNI4fbhA4YYHR4BbOvNGfTrpP6z6C6w08MQGMUY7cC"></instance>
+    <package name="chromecast/fuchsia/stellaragent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/stellaragent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/stellaragent-eng-arm64" id="QimEywjE5L68hwVjwcADLJHBaEnyqeKQQfSeTIPquFsC"></instance>
     </package>
-    <package name="chromecast/fuchsia/stellaragent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/stellaragent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/stellaragent-eng-amd64" id="GK3znF7Jiu4fYg44j-5sGXurm0jfl8At9MSWAKt2f7QC"></instance>
+    <package name="chromecast/fuchsia/stellaragent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/stellaragent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/stellaragent-eng-amd64" id="JWgq1WN7Qg0KVA2wlOAn6-qVCl4J6Y78BDITr1rkxRkC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ultrasoundagent-eng-arm64" version="version:568334" path="prebuilt/third_party/chromecast_eng/ultrasoundagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/ultrasoundagent-eng-arm64" id="CpjpG9NSeyV-MZLKBFtYWrXuElC40JahDiFtDiYtfnIC"></instance>
+    <package name="chromecast/fuchsia/ultrasoundagent-eng-arm64" version="version:568398" path="prebuilt/third_party/chromecast_eng/ultrasoundagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/ultrasoundagent-eng-arm64" id="Kfq_v-si-CmzE6ix84u5sfhaA9KEzheq20Fd2vDZiIQC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ultrasoundagent-eng-amd64" version="version:568334" path="prebuilt/third_party/chromecast_eng/ultrasoundagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/ultrasoundagent-eng-amd64" id="AQfL8V5W3hgbQJi2Shfu6ei6Lby3jima23pN0F-hL6cC"></instance>
+    <package name="chromecast/fuchsia/ultrasoundagent-eng-amd64" version="version:568398" path="prebuilt/third_party/chromecast_eng/ultrasoundagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/ultrasoundagent-eng-amd64" id="Tn-364HIQoEwyVPgwrn9-scxtrTxNhMEtf1QBtYDyJkC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castagent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/castagent-userdebug-arm64" id="ZGg2ACcL5W6rgPDu4t_9XxiWBNY4jXK_SytZCRNueccC"></instance>
+    <package name="chromecast/fuchsia/castagent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/castagent-userdebug-arm64" id="6yr-cLJPtFrEOfxnpMaqosoYCX3HKb5sbAgJhs9PHEgC"></instance>
     </package>
-    <package name="chromecast/fuchsia/castagent-userdebug-amd64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/castagent-userdebug-amd64" id="Fr5LhiFdI-K7sSw_aJYd_FJqNAFB0toJ5XQHOCzu-NsC"></instance>
+    <package name="chromecast/fuchsia/castagent-userdebug-amd64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/castagent-userdebug-amd64" id="rsft_IkMYQp3LeWd68dG-hKB7PJQNnL5R5CkifqRbooC"></instance>
     </package>
-    <package name="chromecast/fuchsia/colortintservice-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/colortintservice/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/colortintservice-userdebug-arm64" id="aDUfDfeqJSS9TdkQU00zGN_w-d2LfpDZhECtcJ-SDuQC"></instance>
+    <package name="chromecast/fuchsia/colortintservice-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/colortintservice/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/colortintservice-userdebug-arm64" id="AX2qFT2ke7MRaSeCDKRHFkA54on-ZziY7Dh8is3yWcwC"></instance>
     </package>
-    <package name="chromecast/fuchsia/commsagent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/commsagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/commsagent-userdebug-arm64" id="J_OwE2LGR_JmS7Kezu0QBG_YiADNynntN9yNkk5bB4sC"></instance>
+    <package name="chromecast/fuchsia/commsagent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/commsagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/commsagent-userdebug-arm64" id="dq-nLKgiFgFWtB4tJNtEQVbo7QbBhIXO5byeiCvKj_8C"></instance>
     </package>
-    <package name="chromecast/fuchsia/conciergeagent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/conciergeagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/conciergeagent-userdebug-arm64" id="Xp7179tW-dLcbDr4QzEU5yLBaTgPtHDFhRduuiE1ZLcC"></instance>
+    <package name="chromecast/fuchsia/conciergeagent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/conciergeagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/conciergeagent-userdebug-arm64" id="6Md80e04uOQh0Q0_L6EQbumlayg3g1b00yfrE5vRHHEC"></instance>
     </package>
-    <package name="chromecast/fuchsia/nestpolicyagent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/nestpolicyagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/nestpolicyagent-userdebug-arm64" id="6V7fa3ouqs0v_WMqQdQWOTyR6yFE-NudVXWnSEtN6_MC"></instance>
+    <package name="chromecast/fuchsia/nestpolicyagent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/nestpolicyagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/nestpolicyagent-userdebug-arm64" id="_PpFxam4cRVnMRutsYwi5GCfvX2qR_Y1NkeiPbEIDlMC"></instance>
     </package>
-    <package name="chromecast/fuchsia/nestpolicyagent-userdebug-amd64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/nestpolicyagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/nestpolicyagent-userdebug-amd64" id="sdz2DoMpMtVc0e203LcVfyRFrISYnkBz_RoU69MqE9UC"></instance>
+    <package name="chromecast/fuchsia/nestpolicyagent-userdebug-amd64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/nestpolicyagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/nestpolicyagent-userdebug-amd64" id="Z5mjuD99od8I89rL6lcQCbicqJGoSuzW7Lxj6ly68cUC"></instance>
     </package>
-    <package name="chromecast/fuchsia/presenceagent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/presenceagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/presenceagent-userdebug-arm64" id="YmNlacS3OeO2KuDa-kazpn_M0f8WUUkqUTnNJgv75MIC"></instance>
+    <package name="chromecast/fuchsia/presenceagent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/presenceagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/presenceagent-userdebug-arm64" id="Xk-gsKS6Uqek4mwH8J3dBgRs0AOmh5Ab1zXv03tSGesC"></instance>
     </package>
-    <package name="chromecast/fuchsia/presenceagent-userdebug-amd64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/presenceagent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/presenceagent-userdebug-amd64" id="hk6PEwOQGjK8xSkTiFzTOIZidTjpWqO8F1utLd3679gC"></instance>
+    <package name="chromecast/fuchsia/presenceagent-userdebug-amd64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/presenceagent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/presenceagent-userdebug-amd64" id="fFtDstrNqp85gBmOI3_TZmv0YSnDhL0bq9BRRUwgNXMC"></instance>
     </package>
-    <package name="chromecast/fuchsia/stellaragent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/stellaragent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/stellaragent-userdebug-arm64" id="mqwvog0bhM0WBx5Gvp0z4SlGSvAxb_4OFd6pKFp580UC"></instance>
+    <package name="chromecast/fuchsia/stellaragent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/stellaragent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/stellaragent-userdebug-arm64" id="3gwcCO1J5m2vi-fbmBU0idxJAdecyFfIOQtuzd340SsC"></instance>
     </package>
-    <package name="chromecast/fuchsia/stellaragent-userdebug-amd64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/stellaragent/arch/x64" internal="true">
-      <instance name="chromecast/fuchsia/stellaragent-userdebug-amd64" id="gt5tmxDIR5sGJ4qKEm7QMx4i-OaM_CxaAlT-_8wt-O8C"></instance>
+    <package name="chromecast/fuchsia/stellaragent-userdebug-amd64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/stellaragent/arch/x64" internal="true">
+      <instance name="chromecast/fuchsia/stellaragent-userdebug-amd64" id="-pfoU15o4vTMM6p8NgF-ZEuzb76SO6upVq7hnTJbCCAC"></instance>
     </package>
-    <package name="chromecast/fuchsia/ultrasoundagent-userdebug-arm64" version="version:568334" path="prebuilt/third_party/chromecast_userdebug/ultrasoundagent/arch/arm64" internal="true">
-      <instance name="chromecast/fuchsia/ultrasoundagent-userdebug-arm64" id="oPue0X6gPWB5czAHV5QTW7ZDywcNPlmHWe9IHtscIDcC"></instance>
+    <package name="chromecast/fuchsia/ultrasoundagent-userdebug-arm64" version="version:568398" path="prebuilt/third_party/chromecast_userdebug/ultrasoundagent/arch/arm64" internal="true">
+      <instance name="chromecast/fuchsia/ultrasoundagent-userdebug-arm64" id="6nNG_sYPyUegHGNStU5xeqL7ZZ1Td7UsBVkqet1ggqUC"></instance>
     </package>
     <package name="chromium/fuchsia/host_tools/linux/amd64/chromedriver" version="version:162.0.8221.0" path="prebuilt/third_party/chromedriver_latest/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
       <instance name="chromium/fuchsia/host_tools/linux/amd64/chromedriver" id="fgOMPJ3OWNBIUN0hDo2-LOyp_8TS2lZzVzDUO74YGw8C"></instance>
@@ -987,59 +987,59 @@
       <instance name="fuchsia/third_party/lean/mac-amd64" id="ZAMdyCRErjQSI4WpUmZCYGO1jQbNfV29VdrF_z_6wa4C"></instance>
       <instance name="fuchsia/third_party/lean/mac-arm64" id="HtXrinUyTzyl3o8pudoX2iB6oeqHE9XD82JpBoIlwbUC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/elaine/kronk/arm64" id="4fGGp8R5QEdSKiFNoDrx2Y8d2wNOc_8ZHF0cKdaqVOYC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/elaine/kronk/arm64" id="3DLz5k_GS8ITjzFrXVplE3LUViWmT2cc_hOvcUZXbL8C"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/elaine/kronk/x64" id="N2Vi5Hp_caXcDfYIvNFa4rJdXlX6P-fNmlNir1vA26MC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/elaine/kronk/x64" id="rrOf_EYdH31V1b7VbPLwRzAWW_T4PdpT2GTcfr8UHiYC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk_eng/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_eng/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/elaine/kronk_eng/arm64" id="HOvcYTKopA9mn_z4vXdvv22dTpg60zA8fi6_s7DO5r0C"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk_eng/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_eng/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/elaine/kronk_eng/arm64" id="MnAHWYtoX2d7cYSNzDwl4y29nxIo50wAQL6QFP4_JKsC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk_eng/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_eng/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/elaine/kronk_eng/x64" id="UFZx1Ko8gN27dgYpmt_xA4YaWIO_d1JNIGxm5CpyVRgC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk_eng/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_eng/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/elaine/kronk_eng/x64" id="lZPMNbG0pd5cYXrAj7BMz88l-oy5fPAiPkYW94jTtcgC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk_userdebug/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_userdebug/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/elaine/kronk_userdebug/arm64" id="vG7Zg0tbYAwrQGCOC97L_PlKSiuggFX1rOSH2CP-ttgC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk_userdebug/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_userdebug/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/elaine/kronk_userdebug/arm64" id="XoyWa3_mcW4AnQOooMQ6MQI5m8FPkA9FuV-KaszM6qUC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/elaine/kronk_userdebug/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_userdebug/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/elaine/kronk_userdebug/x64" id="-RUAJf8b94HAcE2D1mcHN0sgBShgvcIkwqj90Fyb-WQC"></instance>
+    <package name="turquoise_internal/libassistant/elaine/kronk_userdebug/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/elaine/kronk_userdebug/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/elaine/kronk_userdebug/x64" id="dK400Pq6-nJI5k1Om7EWpU-naWIJUDnrdsHJoe9A-N0C"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/estelle/kronk/arm64" id="dCa3tz5zHWcEjVtaOYAiqp1l0C7aME4jBtZ9hQ6XsTgC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/estelle/kronk/arm64" id="r26GXVPvVJNkEV7djBodpaN9sXxfJz_-eDSixcqmTK4C"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/estelle/kronk/x64" id="KJAXMThqpxlrvUNfqYQG35iqkB9fP1EBFAOkTWmniScC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/estelle/kronk/x64" id="oo0tJHN-6QYNG_B-TSjCsR5tr9mZpzfXUTqZXvpc1cUC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk_eng/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_eng/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/estelle/kronk_eng/arm64" id="30r-Lc9ngEwZyiLXJOwXr9HMsLtS_MPmSInbKwUP1I8C"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk_eng/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_eng/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/estelle/kronk_eng/arm64" id="-xMqhPtJq6wYtwCJ6t2gaxyk3pXqambXD_-kefqGCZoC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk_eng/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_eng/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/estelle/kronk_eng/x64" id="0sFmpeD7RBd0TznKWuTYqdDY0KZB0mY-DXMsgZ3LGe4C"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk_eng/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_eng/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/estelle/kronk_eng/x64" id="CnPEb__2BTUFpbjipBGtxfNDOH9C8-IM0rpOHNJ5l5sC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk_userdebug/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_userdebug/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/estelle/kronk_userdebug/arm64" id="38Q4l7HXA4MFeQK-x9kU2QC_qZZuIFqmbo8598xFYPAC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk_userdebug/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_userdebug/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/estelle/kronk_userdebug/arm64" id="BSWv9iGb-_TSVHZFwKn0H9jpGgzT7eBnJq7BAXU_2gcC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/estelle/kronk_userdebug/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_userdebug/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/estelle/kronk_userdebug/x64" id="HiuvgfnQ7A2NC2GkBkQVoui5Fz9rdwgP7z08lVCfNAQC"></instance>
+    <package name="turquoise_internal/libassistant/estelle/kronk_userdebug/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/estelle/kronk_userdebug/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/estelle/kronk_userdebug/x64" id="abOZWZuvs95QTwHcns2NuELZnno3NjnlblGPZD0FKXsC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/newman/kronk/arm64" id="hnUBs2-N93W_vXWR5vIQu4oI8FinaeScuLFI3rq-anAC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/newman/kronk/arm64" id="NaTNEQo--jgHf662glOQsgnYqdDpkRC-0O1UIPd8AvIC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/newman/kronk/x64" id="WeNE1Kj1yY8qpv05QTx23bYIrJiFfrPJz7eOKuBdcaIC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/newman/kronk/x64" id="u98tokZ_F0GgD3fZ0SLL26K3FKJY3KQPY4lfhzvbAJsC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk_eng/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_eng/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/newman/kronk_eng/arm64" id="WH_e5gawFoVimrR2ajUxcJ6U4MD6wTNLoW13GY6FLZEC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk_eng/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_eng/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/newman/kronk_eng/arm64" id="6T0RuIbuaCo8LFH-Bz_ODZfYtQAI4aQZ9b44QSGtdckC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk_eng/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_eng/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/newman/kronk_eng/x64" id="ojPm0jl_nBYmWdyV1jEV3c7LLck7XESAyWzRmvTAeVsC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk_eng/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_eng/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/newman/kronk_eng/x64" id="OMwyuI7HNW93WjDQsYQZTYaTOuTxRo2hgqgvhGoFykkC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk_userdebug/arm64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_userdebug/arm64" internal="true">
-      <instance name="turquoise_internal/libassistant/newman/kronk_userdebug/arm64" id="dOuzKf3zz36l3PhWvYbRzdEPDBOJ6Tb3TI3eGplbmuoC"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk_userdebug/arm64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_userdebug/arm64" internal="true">
+      <instance name="turquoise_internal/libassistant/newman/kronk_userdebug/arm64" id="E0Xh7nNY-pcL7mhRrfmFP25s7ebjf2YSd6mWFii9RGQC"></instance>
     </package>
-    <package name="turquoise_internal/libassistant/newman/kronk_userdebug/x64" version="g3-revision:acp_release_20261216_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_userdebug/x64" internal="true">
-      <instance name="turquoise_internal/libassistant/newman/kronk_userdebug/x64" id="peEkg-6YbkNJi-NqT2ByquXTjqCq5uHEOqsp7xQ_au4C"></instance>
+    <package name="turquoise_internal/libassistant/newman/kronk_userdebug/x64" version="g3-revision:acp_release_20261217_R00_RC00" path="prebuilt/third_party/libassistant/newman/kronk_userdebug/x64" internal="true">
+      <instance name="turquoise_internal/libassistant/newman/kronk_userdebug/x64" id="wbo_UDBYTl3YE8HQXbPKhajqZXXQfVWW9Xva2taDWg8C"></instance>
     </package>
     <package name="fuchsia/third_party/android/libsparse/release/${platform}" version="bid:13155864" path="prebuilt/third_party/libsparse" platforms="linux-amd64">
       <instance name="fuchsia/third_party/android/libsparse/release/linux-amd64" id="1XvyD9yGD2oc4DeZP-2I1WfxzNFx9_G3jymXclZok3kC"></instance>
@@ -1175,14 +1175,14 @@
     <package name="chromium/fuchsia/web_engine/amd64/web_engine" version="version:162.0.8221.0" path="prebuilt/third_party/web_engine_latest/arch/x64">
       <instance name="chromium/fuchsia/web_engine/amd64/web_engine" id="znwieRhn60GATDVFFRqdntOyZyqzm2AM7tEcDUcYTmsC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/web_engine" version="version:162.0.8220.0" path="prebuilt/third_party/web_engine_nest_sd/arch/arm64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/web_engine" id="Gp3JArJCH-rvA4UkZtRWInMV8V4uGt3bAIP0fL6e65oC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/web_engine" version="version:162.0.8222.0" path="prebuilt/third_party/web_engine_nest_sd/arch/arm64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/web_engine" id="MuXPGFa64o_Ev6wLuu4uWsv768isn-gFij6mV8s-3SYC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/web_engine" version="version:162.0.8220.0" path="prebuilt/third_party/web_engine_nest_sd/arch/x64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/web_engine" id="XY2bM_BgQMbUWepBhz2gAc4qPf-8VKiy3CafVWYUfZAC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/web_engine" version="version:162.0.8222.0" path="prebuilt/third_party/web_engine_nest_sd/arch/x64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/web_engine" id="Xljg6iqqSOQyyl1erPXJQRE132jDcu2Ppb10TLUYhUYC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/web_engine" version="version:162.0.8220.0" path="prebuilt/third_party/web_engine_nest_sd_perf/arch/arm64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/web_engine" id="bc3cfNoZfkNh4O5EgxKpLEmO2tLJf_foRvCkfCqR1sAC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/web_engine" version="version:162.0.8222.0" path="prebuilt/third_party/web_engine_nest_sd_perf/arch/arm64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/web_engine" id="9p17wVUKHWLd99wwHJd1fPCaL_2eI85qQpcH8FVWuqAC"></instance>
     </package>
     <package name="chromium/fuchsia/web_engine/arm64/tests" version="version:162.0.8221.0" path="prebuilt/third_party/web_engine_tests_latest/arch/arm64">
       <instance name="chromium/fuchsia/web_engine/arm64/tests" id="vwFt5sfU7NhQaB0V86NofrP59xovbv_CFNRcldgfejQC"></instance>
@@ -1190,14 +1190,14 @@
     <package name="chromium/fuchsia/web_engine/amd64/tests" version="version:162.0.8221.0" path="prebuilt/third_party/web_engine_tests_latest/arch/x64">
       <instance name="chromium/fuchsia/web_engine/amd64/tests" id="KXxzpdhClAe_ORm5N4nskbQaRUloiE7JLLZoaKu6fdgC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/tests" version="version:162.0.8220.0" path="prebuilt/third_party/web_engine_tests_nest_sd/arch/arm64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/tests" id="qdlS_rrAehhEguNhc-M2E0aUsdIjWbNfEpjDB1pu52kC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/tests" version="version:162.0.8222.0" path="prebuilt/third_party/web_engine_tests_nest_sd/arch/arm64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/arm64/tests" id="7QcsCQHsUn0z7EISzTkghs6YAUsRs1ByUYGUcXaH9DIC"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/tests" version="version:162.0.8220.0" path="prebuilt/third_party/web_engine_tests_nest_sd/arch/x64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/tests" id="xCyVWAZdjDPuiR6Df315WHT__j5W2t3bMVP6TX5snZUC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/tests" version="version:162.0.8222.0" path="prebuilt/third_party/web_engine_tests_nest_sd/arch/x64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/size/web_engine/amd64/tests" id="DpEwNIT-JjLPiaF9Zt131xTzg7ccO_xszScCLGZCxV8C"></instance>
     </package>
-    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/tests" version="version:162.0.8220.0" path="prebuilt/third_party/web_engine_tests_nest_sd_perf/arch/arm64">
-      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/tests" id="atrenlZHtgurcEAlvCCxqj4LbZSZD8RevFIF8EZ0EgQC"></instance>
+    <package name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/tests" version="version:162.0.8222.0" path="prebuilt/third_party/web_engine_tests_nest_sd_perf/arch/arm64">
+      <instance name="chrome_internal/fuchsia/nest_sd/tbi/perf/web_engine/arm64/tests" id="igW2-hENT2YFo3QgAxq5rBjJ0UQ4nlPALCcyBMc-qCAC"></instance>
     </package>
     <package name="fuchsia/third_party/zoneinfo" version="version:2026f" path="prebuilt/third_party/zoneinfo" platforms="linux-amd64,linux-arm64">
       <instance name="fuchsia/third_party/zoneinfo" id="Pei5AZgpNcZBkqYHwm81sQeUwORHDz-rt77iulmt6iUC"></instance>
@@ -1206,9 +1206,9 @@
       <instance name="fuchsia/infra/artifacts/linux-amd64" id="opJQVApsA2Ca2Dg0dyL8g-1pXX6rUobfMp06eUkDk90C"></instance>
       <instance name="fuchsia/infra/artifacts/linux-arm64" id="KMIpIgDQEcgoBUaYSjofPR2FjZ1pTkdvVnHkCBXEILIC"></instance>
     </package>
-    <package name="infra/tools/bb/${platform}" version="git_revision:53b46911d24ceb1014eb7c4bb5d6fa2827ad4675" path="prebuilt/tools/buildbucket" platforms="linux-amd64,linux-arm64">
-      <instance name="infra/tools/bb/linux-amd64" id="oPRqU6v2tDM6FC6UCxL4Rzt2DFew-PaJsFxnwRa-b5cC"></instance>
-      <instance name="infra/tools/bb/linux-arm64" id="pZpkzAbd2XFAItSliaLcQ6DdUpi3y-f2U1-D3DsHFtsC"></instance>
+    <package name="infra/tools/bb/${platform}" version="git_revision:edfa0ad4c04a0762610155fe39455b91af37d014" path="prebuilt/tools/buildbucket" platforms="linux-amd64,linux-arm64">
+      <instance name="infra/tools/bb/linux-amd64" id="0ldJYFKNQzWY1WB3yjZwQb3LAmmE1BSOhtxT5G4C38wC"></instance>
+      <instance name="infra/tools/bb/linux-arm64" id="EFdBCKu6np1ttA0SrjsERHzYn9mAbvSejO55qmOwTrEC"></instance>
     </package>
     <package name="fuchsia/tools/buildidtool/${platform}" version="git_revision:f6f4436cebd3fe74077b0314a6cb3e2542b133c1" path="prebuilt/tools/buildidtool/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
       <instance name="fuchsia/tools/buildidtool/linux-amd64" id="QGfWMQXmApHMPHZpASzHzn4Yx_cKNMuY1Q4cBTStBmEC"></instance>
@@ -1216,9 +1216,9 @@
     <package name="fuchsia/tools/buildstats/${platform}" version="git_revision:f6f4436cebd3fe74077b0314a6cb3e2542b133c1" path="prebuilt/tools/buildstats/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
       <instance name="fuchsia/tools/buildstats/linux-amd64" id="qHeS-EVrEn2HJRAqqzWwpI9Pma3OeVdyB_Op-fkTuaIC"></instance>
     </package>
-    <package name="infra/tools/luci/cas/${platform}" version="git_revision:53b46911d24ceb1014eb7c4bb5d6fa2827ad4675" path="prebuilt/tools/cas" platforms="linux-amd64,linux-arm64">
-      <instance name="infra/tools/luci/cas/linux-amd64" id="jroDiEvEZ02dLTdXwF-tV396gRmljHL_wNKrqLDoJwkC"></instance>
-      <instance name="infra/tools/luci/cas/linux-arm64" id="ZBcgZX_sgNYqYjVuCEg691Oq91yswrsjeWxT6iQISYYC"></instance>
+    <package name="infra/tools/luci/cas/${platform}" version="git_revision:edfa0ad4c04a0762610155fe39455b91af37d014" path="prebuilt/tools/cas" platforms="linux-amd64,linux-arm64">
+      <instance name="infra/tools/luci/cas/linux-amd64" id="w2eQfqYsA1RbQyAMf9_16GAoAfirOhGhkk4gYn63ThgC"></instance>
+      <instance name="infra/tools/luci/cas/linux-arm64" id="na1sQO8ClCyjI5fziMUx4xMwn9G0eSBvuQ6PceXL2ukC"></instance>
     </package>
     <package name="fuchsia/infra/casfs-tree/${platform}" version="git_revision:81f2fb38a0914b041c3f25d5a2fb9634259d43b7" path="prebuilt/tools/casfs-tree" platforms="linux-amd64,linux-arm64">
       <instance name="fuchsia/infra/casfs-tree/linux-amd64" id="QocR63hkasrdhcVxGvU0VVQHq50W7Vo-C-OIXZOMFbAC"></instance>
@@ -1242,8 +1242,8 @@
       <instance name="turquoise_internal/infra/fuchsia_builds/mac-amd64" id="1u0YdbTMTA9w0RrvRBKCfkvuZpQ7PjwEOlhUxbrxUXoC"></instance>
       <instance name="turquoise_internal/infra/fuchsia_builds/mac-arm64" id="7M0aASqV8FF3poeuovMOtvpx2kCE3z8BUhZLUV75S7wC"></instance>
     </package>
-    <package name="fuchsia/tools/futility/${platform}" version="git_revision:3337c63ca292c3781e22440ea4a14c4047c5e734" path="prebuilt/tools/futility/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
-      <instance name="fuchsia/tools/futility/linux-amd64" id="4Psnn6BjFsckPKnDL_tkxut539fTd91vZFlUg_UJNCoC"></instance>
+    <package name="fuchsia/tools/futility/${platform}" version="git_revision:f6f4436cebd3fe74077b0314a6cb3e2542b133c1" path="prebuilt/tools/futility/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
+      <instance name="fuchsia/tools/futility/linux-amd64" id="TchUCkIX0DzvNke6Jtpxs3z9K8fOIhhY9x5t3BlDQ48C"></instance>
     </package>
     <package name="fuchsia_internal/tools/ffx-gdoctor/${platform}" version="git_revision:47d8720fbded5fdf9a936eab06e88624e7580829" path="prebuilt/tools/gdoctor" internal="true" platforms="linux-amd64">
       <instance name="fuchsia_internal/tools/ffx-gdoctor/linux-amd64" id="kK3-bY4liBaefiTodt8iGcC98l0hcyRccDHeJHYOMUQC"></instance>
@@ -1251,9 +1251,9 @@
     <package name="pigweed/ghish/${platform}" version="git_revision:37a0c790d04186750004d2b90f59e7e8a4801864" path="prebuilt/tools/ghish" platforms="linux-amd64">
       <instance name="pigweed/ghish/linux-amd64" id="8NvNrr6qiRGLLIy7gVofzO8Ynwg_-UCzAwK3DsthoysC"></instance>
     </package>
-    <package name="infra/tools/luci/gsutil/${platform}" version="git_revision:53b46911d24ceb1014eb7c4bb5d6fa2827ad4675" path="prebuilt/tools/gsutil" platforms="linux-amd64,linux-arm64">
-      <instance name="infra/tools/luci/gsutil/linux-amd64" id="UvLDsswKhnVBsAQ0RxP6xViSIh3m4-K6ivNaB1LAHT8C"></instance>
-      <instance name="infra/tools/luci/gsutil/linux-arm64" id="9kc-znX-dFk_Fcx2kFa0XYQIgzNCu9ohFIjvPWLWTWYC"></instance>
+    <package name="infra/tools/luci/gsutil/${platform}" version="git_revision:edfa0ad4c04a0762610155fe39455b91af37d014" path="prebuilt/tools/gsutil" platforms="linux-amd64,linux-arm64">
+      <instance name="infra/tools/luci/gsutil/linux-amd64" id="fejanStJI8WVy3gc6fBNNikUvvXn7rzIYsrge1t6xAcC"></instance>
+      <instance name="infra/tools/luci/gsutil/linux-arm64" id="ZhYoZyxvQthNNgLNfUIjSNv-nV14V7kVkSg3eAPmkd4C"></instance>
     </package>
     <package name="fuchsia/tools/jiri/${platform}" version="git_revision:791411a2fdef35e16ddc29a1f26ed3243f4d1d58" path="prebuilt/tools/jiri" platforms="linux-amd64,linux-arm64">
       <instance name="fuchsia/tools/jiri/linux-amd64" id="PKlWcaWZRfx5tl9KjE0HPjqefpGjxvjjOn7ayfU4rZMC"></instance>
@@ -1263,9 +1263,9 @@
       <instance name="fuchsia/infra/lkg/linux-amd64" id="Jnq5gcMehlywhioeWj-W_-wGUQU9te6zZSmLXdOz0XkC"></instance>
       <instance name="fuchsia/infra/lkg/linux-arm64" id="7CO3CaJKnQvToHfHPQlqNEuOHBizph4RB7KOCjC-wmUC"></instance>
     </package>
-    <package name="infra/tools/luci/logdog/logdog/${platform}" version="git_revision:53b46911d24ceb1014eb7c4bb5d6fa2827ad4675" path="prebuilt/tools/logdog" platforms="linux-amd64,linux-arm64">
-      <instance name="infra/tools/luci/logdog/logdog/linux-amd64" id="LDMdYZSLc4T32ObKuqkB4XE--_MJAo0VGOjWkxy6ragC"></instance>
-      <instance name="infra/tools/luci/logdog/logdog/linux-arm64" id="vM773kaFwIUoRWrsLefhmpkyFd7b8gCQZzswiGjGfksC"></instance>
+    <package name="infra/tools/luci/logdog/logdog/${platform}" version="git_revision:edfa0ad4c04a0762610155fe39455b91af37d014" path="prebuilt/tools/logdog" platforms="linux-amd64,linux-arm64">
+      <instance name="infra/tools/luci/logdog/logdog/linux-amd64" id="plGFAbOP_Iq9dl6jiy5f2x7ekRPUOyqfB5GmZ0_QBewC"></instance>
+      <instance name="infra/tools/luci/logdog/logdog/linux-arm64" id="LMaQPYDoGktjyD85XL_XRRE2v5PlLfF1WrE_LvT-rYEC"></instance>
     </package>
     <package name="turquoise_internal/infra/lsc/${platform}" version="git_revision:db39c6f2ff53dead2b2740778a33b07ab1b8cb92" path="prebuilt/tools/lsc" internal="true" platforms="linux-amd64,linux-arm64,mac-amd64,mac-arm64">
       <instance name="turquoise_internal/infra/lsc/linux-amd64" id="ikk3jIpt5BiS_T7Syp4-M1-5Wl5QaQ9ju3VLddPHtHEC"></instance>
@@ -1273,9 +1273,9 @@
       <instance name="turquoise_internal/infra/lsc/mac-amd64" id="fcn1g7fnT9AoROPvqHgViwRl1NRcrmJbz-92I7MvsPYC"></instance>
       <instance name="turquoise_internal/infra/lsc/mac-arm64" id="4bbiQjOyDdUHYNgybqKH9twgBoYq2_BUYNeZ1uFB-ecC"></instance>
     </package>
-    <package name="infra/tools/luci-auth/${platform}" version="git_revision:53b46911d24ceb1014eb7c4bb5d6fa2827ad4675" path="prebuilt/tools/luci-auth" platforms="linux-amd64,linux-arm64">
-      <instance name="infra/tools/luci-auth/linux-amd64" id="TKQOlGmozL-yF00fnrXvBnUBRR8AuVAon_90uzgO7xcC"></instance>
-      <instance name="infra/tools/luci-auth/linux-arm64" id="HKYBN_wo3pguEN8ksVSG_krAqqRepvUsVxak7XvrQZsC"></instance>
+    <package name="infra/tools/luci-auth/${platform}" version="git_revision:edfa0ad4c04a0762610155fe39455b91af37d014" path="prebuilt/tools/luci-auth" platforms="linux-amd64,linux-arm64">
+      <instance name="infra/tools/luci-auth/linux-amd64" id="LCL-f37ZAI3d0MSqaRQfCEnF_WTWVR00WI3H6EpDp3YC"></instance>
+      <instance name="infra/tools/luci-auth/linux-arm64" id="EXxml1G4OxGXdWM2vlHCDyn-Z38DR6MFjLl232MJSpQC"></instance>
     </package>
     <package name="fuchsia/tools/ninjatrace/${platform}" version="git_revision:f6f4436cebd3fe74077b0314a6cb3e2542b133c1" path="prebuilt/tools/ninjatrace/{{.OS}}-{{.Arch}}" platforms="linux-amd64">
       <instance name="fuchsia/tools/ninjatrace/linux-amd64" id="6vrOPJydGItV2J500eKTFGxdokPAC0Ecnxt3Q7dDaloC"></instance>
