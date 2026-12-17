@@ -13,13 +13,15 @@ driver/compat.somodule_name
 symbols
 __zircon_driver_note__
 __zircon_driver_rec__
+fuchsia.driver.framework.CompositeNodeManager
+/svc/fuchsia.driver.framework.CompositeNodeManager
+fuchsia.system.state.SystemStateTransition
+/svc/fuchsia.system.state.SystemStateTransition
 fuchsia.inspect.InspectSink
 /svc/fuchsia.inspect.InspectSink
 diagnostics
 fuchsia.logger.LogSink
 /svc/fuchsia.logger.LogSink
-fuchsia.system.state.SystemStateTransition
-/svc/fuchsia.system.state.SystemStateTransition
 fuchsia.driver.compat.Service
 /svc/fuchsia.driver.compat.Service
 fuchsia.hardware.platform.device.Service-
@@ -28,7 +30,7 @@ fuchsia.hardware.ram.metrics.Service
 /svc/fuchsia.hardware.ram.metrics.Service
 gen/src/devices/ram/drivers/aml-ram/aml-ram.cml
 sdk/lib/driver/compat/compat.shard.cml
-sdk/lib/inspect/client.shard.cmlsdk/lib/inspect/offer.shard.cml
+sdk/lib/driver/platform-device.shard.cmlsdk/lib/inspect/client.shard.cmlsdk/lib/inspect/offer.shard.cml
 sdk/lib/inspect/use.shard.cml
 sdk/lib/syslog/client.shard.cml
 sdk/lib/syslog/offer.shard.cml
