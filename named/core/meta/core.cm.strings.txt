@@ -58,10 +58,11 @@ fuchsia.intl.PropertyProvider
 tee_manager
 fuchsia.tee.DeviceInfo
 /svc/fuchsia.tee.DeviceInfo
+diagnostics
+log-storage
 fuchsia.component.Binder
 sampler
 fuchsia.component.SamplerBinder
-diagnostics
 fuchsia.component.DetectBinder
 fuchsia.component.PersistenceBinder
 fuchsia.diagnostics.persistence.PreviousBootDataProvider
@@ -90,7 +91,7 @@ fuchsia.pkg.RepositoryManager
 fuchsia.pkg.rewrite.Engine
 fuchsia.pkg.http.GoogleClient
 fuchsia.pkg.http.Client
-fuchsia.power.battery.BatteryManager
+fuchsia.power.battery.PowerSourceWaiter
 fuchsia.power.topology.test.SystemActivityControl
 fuchsia.security.keymint.Admin
 fuchsia.security.keymint.SealingKeys
@@ -420,6 +421,8 @@ fuchsia.kernel.Stats
 fuchsia.scheduler.RoleManager
 cache
 fuchsia.component.StorageAdmin
+fuchsia.debugger.internal.ZxdumpCollector
+feedback)
 fuchsia.device.NameProvider
 agis
 fuchsia.hardware.power.statecontrol.Admin
@@ -463,6 +466,7 @@ feedback!
 fuchsia.firmware.crash.Watcher
 fuchsia.power.broker.Topology
 fuchsia.power.cpu.DomainController
+fuchsia.power.cpu.IdleStats
 fuchsia.power.cpu.manager.Boost
 fuchsia.storage.blobfs.OverwriteConfiguration
 fuchsia.fonts.Provider
@@ -546,6 +550,7 @@ fuchsia.opencl.loader.Loader
 fuchsia.pkg.Cup
 fuchsia.pkg.FontResolver
 sl4f_bridge_server
+fuchsia.power.battery.BatteryManager
 feedback$
 fuchsia.process.explorer.Query
 fuchsia.recovery.FactoryReset
