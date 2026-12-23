@@ -1,11 +1,17 @@
 {
-  "light_groups": [
-    {
-      "name": "AMBER_LED",
-      "hardware_index": [0],
-      "light_type": "Brightness",
-      "persist": false,
-      "disable_conditions": ["MicSwitch"]
-    }
-  ]
+    "light_groups": [
+        {
+            "name": "AMBER_LED",
+            "hardware_index": [
+                0
+            ],
+            "light_type": "Brightness",
+            "persist": false,
+            "disable_conditions": [
+                "MicSwitch"
+            ],
+            "min_brightness": 0.01,
+            "max_brightness": 0.3
+        }
+    ]
 }
