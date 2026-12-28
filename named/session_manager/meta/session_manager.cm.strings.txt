@@ -16,6 +16,8 @@ fuchsia.feedback.CrashReporter
 /svc/fuchsia.feedback.CrashReporter
 fuchsia.hardware.power.statecontrol.Admin
 /svc/fuchsia.hardware.power.statecontrol.Admin
+fuchsia.power.broker.Topology
+/svc/fuchsia.power.broker.Topology
 fuchsia.power.system.ActivityGovernor
 /svc/fuchsia.power.system.ActivityGovernor
 fuchsia.power.system.BootControl%
@@ -39,7 +41,6 @@ fuchsia.session.window.Manager
 fuchsia.web.Debug
 fuchsia.power.cpu.BoostEnabled
 session
-fuchsia.ui.BacklightEnabled
 fuchsia.session.window.Collection
 fuchsia.session.window.InitialElementUrl
 fuchsia.session.window.InitialViewIdAnnotation
@@ -53,6 +54,7 @@ boot-bin
 dev-backlight
 dev-battery
 dev-gpu
+dev-light
 dev-power-sensor
 dev-temperature
 dev-thermal
@@ -62,6 +64,7 @@ config-data
 dev-bt-hci
 dev-class-radar
 dev-hrtimer
+dev-input-report
 root-ssl-certificates
 tzdata-icu
 tzdata-icu-44-le
@@ -76,6 +79,7 @@ fuchsia.audio.device.Registry
 fuchsia.bluetooth.a2dp.AudioMode
 fuchsia.bluetooth.avrcp.PeerManager
 fuchsia.bluetooth.bredr.Profile
+fuchsia.bluetooth.gatt.Server
 fuchsia.bluetooth.gatt2.Server
 fuchsia.bluetooth.hfp.Hfp
 fuchsia.bluetooth.le.Central
@@ -83,6 +87,7 @@ fuchsia.bluetooth.le.Peripheral
 fuchsia.bluetooth.le.PrivilegedPeripheral
 fuchsia.bluetooth.sys.Access
 fuchsia.bluetooth.sys.AddressLookup
+fuchsia.bluetooth.sys.Bootstrap
 fuchsia.bluetooth.sys.HostWatcher
 fuchsia.bluetooth.sys.Pairing
 fuchsia.buildinfo.Provider
@@ -162,10 +167,8 @@ fuchsia.paver.Paver
 fuchsia.posix.socket.Provider
 fuchsia.power.CollaborativeRebootInitiator
 fuchsia.power.battery.BatteryManager
-fuchsia.power.broker.Topology
 fuchsia.power.button.Monitor
 fuchsia.power.cpu.DomainController
-fuchsia.power.cpu.IdleStats
 fuchsia.power.cpu.manager.Boost
 fuchsia.power.profile.Watcher
 fuchsia.power.systemmode.ClientConfigurator
@@ -184,7 +187,6 @@ fuchsia.settings.Input
 fuchsia.settings.Intl
 fuchsia.settings.Keyboard
 fuchsia.settings.Light
-fuchsia.settings.LightWatcher
 fuchsia.settings.NightMode
 fuchsia.settings.Privacy
 fuchsia.settings.Setup
@@ -209,7 +211,6 @@ fuchsia.ui.composition.FlatlandFactory
 fuchsia.ui.composition.ScreenCapture
 fuchsia.ui.composition.Screenshot
 fuchsia.ui.composition.TrustedFlatlandFactory
-fuchsia.ui.composition.internal.DisplayRegistry
 fuchsia.ui.composition.internal.ScreenCapture
 fuchsia.ui.display.color.Converter
 fuchsia.ui.display.internal.DisplayPower
