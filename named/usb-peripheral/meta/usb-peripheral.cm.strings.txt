@@ -4,8 +4,6 @@ driver/usb-peripheral.sobind
 meta/bind/usb-peripheral.bindbc
 colocate
 true
-default_dispatcher_opts
-allow_sync_calls
 fuchsia.driver.usb.peripheral
 kboot_functions
 fuchsia.usb.PeripheralConfig.Functions
@@ -29,7 +27,7 @@ fuchsia.hardware.usb.peripheral.Service
 fuchsia.hardware.usb.function.UsbFunctionService5
 /svc/fuchsia.hardware.usb.function.UsbFunctionService
 /svc/fuchsia.hardware.usb.peripheral.Service
-src/devices/usb/drivers/usb-peripheral/meta/usb-peripheral.cml
+bazel-out/fuchsia_platform_arm64-opt/bin/src/devices/usb/drivers/usb-peripheral/usb-peripheral.cml
 sdk/lib/inspect/client.shard.cmlsdk/lib/inspect/offer.shard.cml
 sdk/lib/inspect/use.shard.cml
 sdk/lib/syslog/client.shard.cml
