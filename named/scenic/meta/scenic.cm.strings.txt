@@ -6,6 +6,8 @@ fuchsia.scenic.DisplayCompositionEnableHeuristics
 display_composition_enable_heuristics
 fuchsia.scenic.DisplayRotation
 display_rotation
+fuchsia.scenic.EnableMultiDisplay
+enable_multi_display
 fuchsia.scenic.FrameCounterOverlay
 enable_frame_counter_overlay
 fuchsia.scenic.FramePredictionMarginInUs
@@ -16,6 +18,10 @@ fuchsia.scenic.ICanHazDisplayId
 i_can_haz_display_id
 fuchsia.scenic.ICanHazDisplayMode
 i_can_haz_display_mode
+fuchsia.scenic.ImageImportPolicy
+image_import_policy
+fuchsia.scenic.ImageImportWorkers
+image_import_workers
 fuchsia.scenic.MaxDisplayHorizontalResolutionPx
 max_display_horizontal_resolution_px
 fuchsia.scenic.MaxDisplayRefreshRateMillihertz
@@ -72,6 +78,7 @@ fuchsia.ui.composition.ScreenCapture
 fuchsia.ui.composition.Screenshot
 fuchsia.ui.composition.TrustedFlatlandFactory
 fuchsia.ui.composition.internal.DisplayOwnership
+fuchsia.ui.composition.internal.DisplayRegistry
 fuchsia.ui.composition.internal.ScreenCapture
 fuchsia.ui.display.color.Converter
 fuchsia.ui.display.internal.DisplayPower
@@ -99,6 +106,7 @@ fuchsia.ui.composition.Allocator%
 /svc/fuchsia.ui.composition.TrustedFlatlandFactory
 fuchsia.ui.composition.internal.DisplayOwnership5
 /svc/fuchsia.ui.composition.internal.DisplayOwnership
+/svc/fuchsia.ui.composition.internal.DisplayRegistry
 /svc/fuchsia.ui.composition.internal.ScreenCapture
 /svc/fuchsia.ui.display.color.Converter
 fuchsia.ui.display.internal.DisplayPower-
@@ -130,4 +138,5 @@ sdk/lib/trace/client.shard.cml
 sdk/lib/trace/offer.shard.cml
 sdk/lib/trace/use.shard.cml
 sdk/lib/vulkan/client.shard.cml
+src/ui/scenic/bin/meta/config.shard.cml
 src/ui/scenic/bin/meta/scenic-impl.shard.cml
