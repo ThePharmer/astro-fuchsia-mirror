@@ -164,3 +164,10 @@ The daily sync places each build when it first appears. When another channel shi
 | 34.20261227.103.1 | user-with-ota-canary-release-signed | v13740 | lines/late/34.20261227.103.1 |
 | 34.20261227.103.1 | user-with-ota-canary-signed | v13741 | lines/late/34.20261227.103.1 |
 | 34.20261227.103.1 | user-with-ota-canary-release-signed-netstack3 | v13742 | lines/late/34.20261227.103.1 |
+| 33.20261022.103.5001 | user-with-ota-partner-prodfood-hotpatch-release | v13749 | lines/releases/33.20261022.103 |
+| 33.20261022.103.5001 | user-with-ota-prodfood-hotpatch-release-gia | v13750 | lines/releases/33.20261022.103 |
+| 33.20261022.103.5001 | user-with-ota-prodfood-hotpatch-release | v13751 | lines/releases/33.20261022.103 |
+| 33.20261022.103.5001 | user-with-ota-prodfood-test | v13757 | lines/releases/33.20261022.103 |
+| 34.20261228.103.1 | user-with-ota-canary-release-signed | v13752 | lines/late/34.20261228.103.1 |
+| 34.20261228.103.1 | user-with-ota-canary-signed | v13753 | lines/late/34.20261228.103.1 |
+| 34.20261228.103.1 | user-with-ota-canary-release-signed-netstack3 | v13754 | lines/late/34.20261228.103.1 |
